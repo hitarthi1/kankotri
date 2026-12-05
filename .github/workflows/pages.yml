@@ -30,6 +30,11 @@ jobs:
         run: npm ci
       - name: Build site
         run: npm run build
+      - name: Version static assets
+        run: |
+          for file in dist/index.html dist/index-gu.html; do
+            sed -i "s/\(styles\.css\|config\.js\|config-gu\.js\|script\.js\)\"/\1?v=${GITHUB_SHA}\"/g" "$file"
+          done
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
