@@ -69,8 +69,16 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
-    intro: "We would like to inform everyone that",
+    intro: "We would like to inform everyone that, by the grace of our family deity, Shri Khamlai Mataji, an auspicious time has been set for this joyful occasion...\nMahuva resident (currently in Patan)",
+    details: "Sanand resident (currently in Ahmedabad)\nDaughter of Vaishaliben and Shri Vardhamankumar Ranchhodlal Patel\nOn the auspicious day of Thursday, 7 May 2026 (Vaishakh Vad Panchami, Vikram Samvat 2082), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
     people: [
+            {
+        title: "Chi. Hitarthi",
+        relation: "Daughter of",
+        parents: ["Shri. Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
+        grandRelation: "Granddaughter of",
+        grandparents: ["Shri Mohanlal Punjiram Patel", "Smt. Kantaben Mohanlal Patel"]
+      },
       {
         title: "Chi. Rutvik",
         relation: "Son of",
@@ -78,13 +86,7 @@ window.INVITATION = {
         grandRelation: "Grandson of",
         grandparents: ["Shri. Mohanlal Patel", "Smt. Narmada Patel"]
       },
-      {
-        title: "Chi. Hitarthi",
-        relation: "Daughter of",
-        parents: ["Shri. Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
-        grandRelation: "Granddaughter of",
-        grandparents: ["Shri Mohanlal Punjiram Patel", "Smt. Kantaben Mohanlal Patel"]
-      }
+
     ]
   },
 
@@ -95,10 +97,7 @@ window.INVITATION = {
     day: "12",
     month: "FEB",
     year: "2027",
-    buttonText: "Reveal the Date",
-    afterRevealText: "Save the Date",
-    // Optional: names shown while the month reel spins (defaults to JAN–DEC)
-    monthNames: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+    caption: "Vikram Samvat 2082, Vaishakh Vad Panchami, Thursday"
   },
 
   /* ---------- 5. Venue picture ---------- */
@@ -112,11 +111,11 @@ window.INVITATION = {
     show: true,
     // type "photo": image + caption   |   type "text": a short note
     frames: [
-      { type: "photo", image: "images/1.png", caption: "#howitstarted" },
+      { type: "photo", image: "images/couple-airport-selfie.jpg", caption: "#howitstarted" },
       { type: "text", text: "Some stories begin with grand gestures. Ours started with a simple conversation." },
-      { type: "photo", image: "images/2.jpg", caption: "#adventures" },
+      { type: "photo", image: "images/couple-night-selfie.jpg", caption: "#adventures" },
       { type: "text", text: "Friendship grew into something more, and we realized life's best moments were the ones we shared together." },
-      { type: "photo", image: "images/3.jpg", caption: "#thelittlethings" }
+      { type: "photo", image: "images/couple-evening-selfie.jpg", caption: "#thelittlethings" }
     ]
   },
 
@@ -125,22 +124,72 @@ window.INVITATION = {
     show: true,
     heading: "Ceremonies",
     events: [
-      { name: "Mandap",   venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Fri, 11 Dec 2026", time: "01:00 PM", image: "" },
-      { name: "Haldi",     venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Fri, 11 Dec 2026", time: "3:00 PM",  image: "images/haldi.png" },
-      { name: "Sangeet",   venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Fri, 11 Dec 2026", time: "8:00 PM",  image: "images/sangeet.png" },
-      { name: "Baarat Begin",    venue: "Mayur Motors, Canal road, Surat.", mapLink: "https://maps.app.goo.gl/5bQri465XPbAqst5A", date: "Sat, 12 Dec 2026", time: "3:00 PM",  image: "images/baarat.png" },
-      { name: "Wedding",    venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Sat, 12 Dec 2026", time: "6:30 PM",  image: "images/wedding.png" }
+      { name: "Mandap",           venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 11 Dec 2026",  time: "01:00 PM", image: "" },
+      { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                 time: "",         image: "images/bhojan.svg" },
+      { name: "Jan Agaman",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "3:00 PM",  image: "images/baarat.png" },
+      { name: "Hast Melap",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "6:30 PM",  image: "images/wedding.png" },
+      { name: "Kanya Vidai",      venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                 time: "",         image: "images/kanya-vidai.svg" }
     ]
   },
 
-  /* ---------- 8. Best compliments ---------- */
+  /* ---------- 8. Family groups ---------- */
   compliments: {
     show: true,
-    heading: "With Best Compliments From:",
-    names: [
-      "Shri Sureshbhai Bavchandbhai Usadadiya & Family",
-      "Smt. Mahesh & Nimesh Vekariya & Family (Bhanej)",
-      "Shri Sureshbhai Chodavadiya & Family (Mama-Mami)"
+    intro: {
+      heading: "A Sweet Note",
+      paragraphs: [
+        "Please keep this invitation safe—make sure it doesn't fall. Read it slowly, line by line, so nothing is missed. This is a special moment, blessed by nature's grace.",
+        "We are waiting for you, so get ready to join us for our aunt's wedding!"
+      ],
+      names: ["Harsh", "Bhagya", "Nivaan", "Vihana", "Kyara", "Nihit", "Nirvi", "Viraya"]
+    },
+    groups: [
+      {
+        heading: "With Love",
+        columns: [
+          [
+            "Shri Viththalbhai Ranchhodlal Patel",
+            "Late Hasmukhbhai Ranchhodlal Patel",
+            "Shri Dilipbhai Viththalbhai Patel",
+            "Shri Jayeshkumar Hasmukhbhai Patel",
+            "Shri Niteshkumar Hasmukhbhai Patel"
+          ],
+          [
+            "Shri Chaitanikumar Dilipbhai Patel",
+            "Shri Dhairya Ashokkumar Patel",
+            "Shri Harsh Jayeshkumar Patel",
+            "Shri Vivaan Niteshkumar Patel"
+          ]
+        ]
+      },
+      {
+        heading: "Looking Forward to Seeing You",
+        columns: [
+          [
+            "Smt. Vimalaben Viththalbhai Patel",
+            "Gangaswaroop Jyotsnaben Hasmukhbhai Patel",
+            "Smt. Ketalaben Dilipbhai Patel"
+          ],
+          [
+            "Smt. Binaben Jayeshkumar Patel",
+            "Smt. Nilamben Niteshkumar Patel",
+            "Smt. Shreyaben Chaitanikumar Patel"
+          ]
+        ]
+      },
+      {
+        heading: "Eager to Welcome You",
+        columns: [
+          [
+            "Dakshaben Mukeshkumar Patel",
+            "Kiranben Vipinkumar Patel"
+          ],
+          [
+            "Bhavnaben Dilipkumar Patel",
+            "Visha Chintankumar Gandhi"
+          ]
+        ]
+      }
     ]
   },
 
@@ -163,13 +212,13 @@ window.INVITATION = {
       confirmText: "Open Instagram",
       cancelText: "Not now"
     },
-    mapUrl: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6"
+    mapUrl: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7"
     // The calendar button downloads this event (.ics file)
     // calendar: {
     //   title: "Rutvik & Hitarthi — Wedding",
     //   start: "2026-12-12T19:00:00",   // local time, YYYY-MM-DDTHH:MM:SS
     //   end: "2026-12-12T23:59:00",
-    //   location: "Rudraksh Party Plot, Surat."
+    //   location: "Kausar - Banquet Hall Ahmedabad"
     // }
   },
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-labelledby="title">
+  <title id="title">Couple leaving through a decorated doorway</title>
+  <path d="M43 132V61c0-31 25-53 57-53s57 22 57 53v71" fill="#eed9a0" stroke="#c9a24a" stroke-width="4"/>
+  <path d="M57 132V62c0-23 18-40 43-40s43 17 43 40v70" fill="#fffaf0" stroke="#6e1c27" stroke-width="2"/>
+  <path d="M67 52c10-13 22-20 33-20s23 7 33 20" fill="none" stroke="#c9a24a" stroke-width="3"/>
+  <circle cx="82" cy="67" r="10" fill="#e7a3b1" stroke="#6e1c27" stroke-width="2"/>
+  <path d="M68 125c2-33 5-48 14-48s14 15 16 48" fill="#6e1c27" stroke="#4e1119" stroke-width="2"/>
+  <path d="M82 79v35m-10-15 10 8 10-8" fill="none" stroke="#eed9a0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="116" cy="69" r="9" fill="#d8a16b" stroke="#6e1c27" stroke-width="2"/>
+  <path d="M103 125c2-28 5-43 13-43s12 15 14 43" fill="#c9a24a" stroke="#6e1c27" stroke-width="2"/>
+  <path d="M97 99c6 4 12 4 18 0" fill="none" stroke="#6e1c27" stroke-width="3" stroke-linecap="round"/>
+  <path d="M35 55c7-8 12-8 19 0m92 0c7-8 12-8 19 0" fill="none" stroke="#7c9a6b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="44" cy="46" r="4" fill="#e7a3b1"/><circle cx="54" cy="49" r="4" fill="#c9a24a"/>
+  <circle cx="156" cy="46" r="4" fill="#e7a3b1"/><circle cx="146" cy="49" r="4" fill="#c9a24a"/>
+  <path d="M23 132h154" stroke="#6e1c27" stroke-width="3" stroke-linecap="round"/>
+</svg>

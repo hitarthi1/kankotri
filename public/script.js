@@ -319,23 +319,24 @@
         '<p class="rel">' + esc(p.relation) + "</p>" + joinAnd(p.parents)
         // + '<p class="rel">' + esc(p.grandRelation) + "</p>" + joinAnd(p.grandparents)
       );
-    }).join("") + "</section>";
+    }).join("") +
+      (f.details ? '<p class="family-details">' + esc(f.details) + "</p>" : "") +
+      "</section>";
   }
 
   function renderSaveTheDate() {
     var s = C.saveTheDate;
     if (!on(s)) return "";
-    function plaque(key, label) {
-      return '<div class="plaque" data-key="' + key + '"><span class="plaque-label">' + esc(label) + '</span>' +
-        '<div class="plaque-face"><div class="reel"><span aria-hidden="true">&nbsp;</span></div></div></div>';
+    function plaque(label, value) {
+      return '<div class="plaque"><span class="plaque-label">' + esc(label) + '</span>' +
+        '<div class="plaque-face"><span class="plaque-value">' + esc(value) + '</span></div></div>';
     }
     return '<section class="std paper" id="std">' +
       '<div class="std-motif">' + ART.lotusMotif() + "</div>" +
       '<div class="std-row">' + elephant("elephant--left") +
         '<div class="plaques" aria-live="polite">' +
-          plaque("day", s.labels.day) + plaque("month", s.labels.month) + plaque("year", s.labels.year) +
-          '<div class="std-action"><button class="btn" type="button" id="revealBtn">' + esc(s.buttonText) + "</button>" +
-          '<p class="std-after">' + esc(s.afterRevealText) + "</p></div>" +
+          plaque(s.labels.day, s.day) + plaque(s.labels.month, s.month) + plaque(s.labels.year, s.year) +
+          '<p class="std-caption">' + esc(s.caption) + "</p>" +
         "</div>" + elephant("elephant--right") +
       "</div></section>";
   }
@@ -372,13 +373,16 @@
       '<path class="i" d="M7 333 L7 76 Q7 48 32 48 Q60 48 76 28 Q98 8 125 8 Q152 8 174 28 Q190 48 218 48 Q243 48 243 76 L243 333 Z"/></svg>';
     var events = c.events || [];
     var cards = events.map(function (e, i) {
+      var when = e.date || e.time
+        ? '<div class="cer-when">' + (e.date ? "<span>" + esc(e.date) + "</span>" : "") + (e.time ? "<small>" + esc(e.time) + "</small>" : "") + "</div>"
+        : "";
       var card = '<article class="cer-card reveal" style="--i:' + (i % 3) + '">' + outline + '<div class="cer-card-inner">' +
         '<div class="cer-art">' + imgOr(e.image, ART.mandap(), e.name) + "</div>" +
         "<h3>" + esc(e.name) + "</h3>" +
         '<div class="cer-venue"><span>' + esc(e.venue) + "</span>" +
         (e.mapLink ? '<a class="cer-pin" href="' + esc(e.mapLink) + '" target="_blank" rel="noopener" aria-label="' + esc(ui.mapForPrefix || "Open map") + ' ' + esc(e.name) + '">' + ICONS.pin + "</a>" : "") +
         "</div>" +
-        '<div class="cer-when"><span>' + esc(e.date) + "</span><small>" + esc(e.time) + "</small></div>" +
+        when +
         "</div></article>";
       return card + (i === 2 && events.length > 3 ? '<div class="cer-divider">' + ART.divider() + "</div>" : "");
     }).join("");
@@ -401,7 +405,20 @@
   function renderClosingScrolls() {
     var out = "";
     var cm = C.compliments, n = C.notes;
-    if (on(cm)) out += scroll("<h3>" + esc(cm.heading) + '</h3><div class="list">' + (cm.names || []).map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("") + "</div>");
+    if (on(cm) && cm.intro) {
+      var intro = cm.intro;
+      var paragraphs = (intro.paragraphs || []).map(function (text) { return "<p>" + esc(text) + "</p>"; }).join("");
+      var names = (intro.names || []).length
+        ? '<p class="module-names">' + intro.names.map(esc).join(", ") + "</p>"
+        : "";
+      out += scroll("<h3>" + esc(intro.heading) + '</h3><div class="module-copy">' + paragraphs + "</div>" + names);
+    }
+    if (on(cm)) out += (cm.groups || []).map(function (group) {
+      var columns = (group.columns || []).map(function (names) {
+        return '<div class="list">' + names.map(function (name) { return "<p>" + esc(name) + "</p>"; }).join("") + "</div>";
+      }).join("");
+      return scroll("<h3>" + esc(group.heading) + '</h3><div class="compliment-columns">' + columns + "</div>");
+    }).join("");
     if (on(n)) out += scroll("<h3>" + esc(n.heading) + '</h3><div class="list">' + (n.items || []).map(function (x) { return "<p>&ndash;" + esc(x) + "</p>"; }).join("") + "</div>");
     return out ? '<section class="scroll-section paper">' + out + "</section>" : "";
   }
@@ -543,7 +560,7 @@
   renderLangSwitch();
   setupMusic();
   setupScrolls();
-  setupDateReveal();
+  setupDateCelebration();
   setupStory();
   setupHeroParallax();
   setupLinks();
@@ -575,14 +592,6 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  function toNative(str, digits) {
-    return digits ? String(str).replace(/[0-9]/g, function (d) { return digits.charAt(+d); }) : String(str);
-  }
-  function toAscii(str, digits) {
-    if (!digits) return String(str);
-    return String(str).replace(/./g, function (ch) { var i = digits.indexOf(ch); return i > -1 ? String(i) : ch; });
-  }
-
   function confetti(section) {
     if (reduceMotion || !section.animate) return;
     var motif = $(".std-motif", section);
@@ -606,45 +615,35 @@
     }
   }
 
-  function setupDateReveal() {
-    var btn = $("#revealBtn");
-    if (!btn) return;
-    var s = C.saveTheDate;
-    var digits = s.digits || "";
-    var months = s.monthNames || ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
-    var baseYear = parseInt(toAscii(s.year, digits), 10) || new Date().getFullYear();
-    function pool(key) {
-      var out = [], i;
-      for (i = 0; i < 16; i++) {
-        if (key === "day") out.push(toNative(String(1 + Math.floor(Math.random() * 28)).padStart(2, "0"), digits));
-        else if (key === "month") out.push(months[Math.floor(Math.random() * months.length)]);
-        else out.push(toNative(baseYear + Math.floor(Math.random() * 5) - 2, digits));
-      }
-      out.push(s[key]);
-      return out;
+  function setupDateCelebration() {
+    var section = $("#std");
+    if (!section) return;
+    function addConfetti() {
+      if (section.getAttribute("data-confetti-started") === "true") return;
+      section.setAttribute("data-confetti-started", "true");
+      confetti(section);
     }
-    btn.addEventListener("click", function () {
-      btn.disabled = true;
-      var section = $("#std");
-      var longest = 0;
-      $all(".plaque", section).forEach(function (pl, idx) {
-        var reel = $(".reel", pl);
-        var values = pool(pl.getAttribute("data-key"));
-        reel.innerHTML = values.map(function (v, i) { return "<span" + (i < values.length - 1 ? ' aria-hidden="true"' : "") + ">" + esc(v) + "</span>"; }).join("");
-        var h = reel.firstChild.offsetHeight;
-        var dur = reduceMotion ? 0 : 2000 + idx * 450;
-        longest = Math.max(longest, dur);
-        reel.style.transition = "none";
-        reel.style.transform = "translateY(0)";
-        void reel.offsetHeight;
-        reel.style.transition = "transform " + dur + "ms cubic-bezier(.12,.75,.12,1)";
-        reel.style.transform = "translateY(" + -(values.length - 1) * h + "px)";
-      });
-      setTimeout(function () {
-        section.classList.add("is-revealed");
-        confetti(section);
-      }, longest + 80);
-    });
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          addConfetti();
+          observer.disconnect();
+        });
+      }, { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
+      observer.observe(section);
+      return;
+    }
+    function checkVisibility() {
+      var rect = section.getBoundingClientRect();
+      if (rect.top >= window.innerHeight * 0.92 || rect.bottom <= 0) return;
+      window.removeEventListener("scroll", checkVisibility);
+      window.removeEventListener("resize", checkVisibility);
+      addConfetti();
+    }
+    window.addEventListener("scroll", checkVisibility, { passive: true });
+    window.addEventListener("resize", checkVisibility);
+    checkVisibility();
   }
 
   function setupStory() {
