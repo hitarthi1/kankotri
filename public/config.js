@@ -69,6 +69,7 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
+    intro: "We are pleased to announce that",
     people: [
       {
         title: "Chi. Rutvik",

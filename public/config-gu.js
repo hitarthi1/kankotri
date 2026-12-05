@@ -69,6 +69,7 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
+    intro: "સર્વે જણાવવાનું કે",
     people: [
       {
         title: "ચી. રુત્વિક",
