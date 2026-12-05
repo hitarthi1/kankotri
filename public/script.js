@@ -258,6 +258,11 @@
 
     var parts = location.pathname.split("/").filter(Boolean);
     if (!parts.length) return "";
+    var baseParts = new URL("script.js", location.href).pathname.replace(/\/script\.js$/, "").split("/").filter(Boolean);
+    if (baseParts.length && baseParts.every(function (part, index) { return parts[index] === part; })) {
+      parts = parts.slice(baseParts.length);
+    }
+    if (!parts.length) return "";
     var last = parts[parts.length - 1].replace(/\.(html?|php)$/i, "");
     if (last && !/^(index|index-gu)$/.test(last)) {
       try { return decodeURIComponent(last).replace(/[-_]+/g, " ").trim().slice(0, 80); }
