@@ -461,7 +461,7 @@ body.is-opened .scroll-cue { opacity: 1; }
   .door .elephant { width: 34vw; }
   .door .sprig { width: 22vw; }
   .cover-card { width: 76vw; height: auto; min-height: 50vh; }
-  .scroll .compliment-columns { grid-template-columns: 1fr; gap: 7px; }
+  .scroll .compliment-columns { grid-template-columns: 1fr; gap: 7px; text-align: center; }
   .std .elephant { display: none; }
   .plaques { padding-bottom: 74px; }
   .story-sticky { height: 440px; top: max(0px, calc(50vh - 220px)); }
