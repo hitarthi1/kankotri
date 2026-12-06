@@ -343,7 +343,8 @@
       (f.people || []).map(function (p) {
       return scroll(
         "<h2>" + esc(p.title) + "</h2>" +
-        '<p class="rel">' + esc(p.relation) + "</p>" + joinAnd(p.parents)
+        '<p class="rel">' + esc(p.relation) + "</p>" + joinAnd(p.parents) +
+        (p.residence ? '<p class="residence">' + esc(p.residence) + "</p>" : "")
         // + '<p class="rel">' + esc(p.grandRelation) + "</p>" + joinAnd(p.grandparents)
       );
     }).join("") +

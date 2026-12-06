@@ -55,12 +55,12 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML=`
     <section class="family-section">
       <article>
         <h2>${i.groomFull}</h2><p>Son of</p>
-        <b>${i.groomParents[1]}</b><b>${i.groomParents[2]}</b><b>${i.groomParents[3]}</b>
+        <b>${i.groomParents[1]}</b><b>${i.groomParents[2]}</b><b>${i.groomParents[3]}</b><b class="residence">${i.groomResidence}</b>
         <div class="mini-photo groom-photo"><span>P</span></div>
       </article>
       <article>
         <h2>${i.brideFull}</h2><p>Daughter of</p>
-        <b>${i.brideParents[1]}</b><b>${i.brideParents[2]}</b><b>${i.brideParents[3]}</b>
+        <b>${i.brideParents[1]}</b><b>${i.brideParents[2]}</b><b>${i.brideParents[3]}</b><b class="residence">${i.brideResidence}</b>
         <div class="mini-photo bride-photo"><span>I</span></div>
       </article>
     </section>

@@ -50,7 +50,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "श्री गणेशाय नमः",
-    message: "We cordially invite you to grace the auspicious occasion of the marriage of Hitarthi & Rutvik",
+    message: "We warmly invite you to celebrate the wedding of Hitarthi and Rutvik with us.",
     buttonText: "Tap to open",
     guestPrefix: "Dear",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -61,7 +61,7 @@ window.INVITATION = {
       label: "Hosts",
       names: ["Shri Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
       contacts: [
-        { address: "34, Rambag Society, Balisana, Patan", phone: "9979255885" },
+        { address: "34, Rambag Society, Balisana, Dist Patan", phone: "9979255885" },
         { address: "34, Maruti Anand Township, Chitra, Bhavnagar", phone: "7043694646" }
       ]
     }
@@ -79,13 +79,14 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
-    intro: "We would like to inform everyone that, by the grace of our family deity, Shri Bhavani Mataji, an auspicious time has been set for this joyful occasion...\nBalisana resident (currently in Bhavnagar)",
-    details: "Sander resident (currently in Ahmedabad)\nOn the auspicious Friday, 12 February 2027 (Maha Sud Shashti, Vikram Samvat 2083), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
+    intro: "By the grace of our family deity, Shri Bhavani Mataji, we are delighted to share the joyful news of Hitarthi and Rutvik's wedding.",
+    details: "On Friday, 12 February 2027 (Maha Sud Shashti, Vikram Samvat 2083), Hitarthi and Rutvik will be united in marriage in front of Agnidev, accompanied by Vedic chants and traditional rites.\nPlease join us to bless the couple and celebrate this joyous occasion.",
     people: [
             {
         title: "Hitarthi",
         relation: "Beloved Daughter of",
         parents: ["Shri. Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
+        residence: "Balisana resident (currently in Bhavnagar)",
         grandRelation: "Granddaughter of",
         grandparents: ["Shri Mohanlal Punjiram Patel", "Smt. Kantaben Mohanlal Patel"]
       },
@@ -93,6 +94,7 @@ window.INVITATION = {
         title: "Rutvik",
         relation: "Beloved Son of",
         parents: ["Shri. Dilipbhai Mohanbhai Patel", "Smt. Bhavnaben Dilipbhai Patel"],
+        residence: "Sander resident (currently in Ahmedabad)",
         grandRelation: "Grandson of",
         grandparents: ["Shri. Mohanlal Patel", "Smt. Narmada Patel"]
       },
@@ -149,8 +151,8 @@ window.INVITATION = {
     intro: {
       heading: "A Sweet Note",
       paragraphs: [
-        "Please keep this invitation safe—make sure it doesn't fall. Read it slowly, line by line, so nothing is missed. This is a special moment, blessed by nature's grace.",
-        "We are waiting for you, so get ready to join us for our sister's wedding!"
+        "Please keep this invitation safe and read it carefully, line by line, so no detail is missed. Nature has blessed us with this special moment.",
+        "We are eagerly waiting for you. Please join us to celebrate our sister's wedding!"
       ],
       names: ["Het", "Devanshi", "Vaidehi", "Param", "Vraj","Vrund","Snehi","Ansh"]
     },
@@ -239,7 +241,7 @@ window.INVITATION = {
   /* ---------- 11. Closing ---------- */
   closing: {
     show: true,
-    message: "Your Presence Means the Everything to Us",
+    message: "Your presence means everything to us.",
     backgroundImage: ""            // e.g. "images/palace-sunset.jpg"
   },
 
