@@ -257,7 +257,6 @@ window.INVITATION = {
     mapLabel: "Open map",
     mapLocationLabel: "Google Location",
     calendarLabel: "Add to calendar",
-    printLabel: "Save PDF",
     venueAlt: "Wedding venue",
     logoAlt: "Logo",
     mapForPrefix: "Open map for",

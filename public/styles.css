@@ -440,11 +440,6 @@ body.is-opened .scroll-cue { opacity: 1; }
   width: auto; display: inline-flex; align-items: center; justify-content: center; gap: 0;
   padding: 0 12px; font-size: .85rem; font-weight: 600; text-decoration: none; white-space: nowrap;
 }
-.icon-btn--print {
-  width: auto; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 0 12px; font-size: .85rem; font-weight: 600;
-}
-.icon-btn--print svg { width: 24px; height: 24px; flex: none; }
 .icon-btn--location svg { width: 24px; height: 24px; flex: none; }
 .icon-btn:hover { transform: translateY(-3px); color: var(--maroon); }
 .icon-btn svg { width: 100%; height: 100%; }
@@ -529,66 +524,4 @@ body.is-opened .scroll-cue { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
   .hero-names span { opacity: 1; }
-}
-
-@media print {
-  @page { size: A4 portrait; margin: 8mm; }
-  html, body {
-    width: 100%;
-    height: auto;
-    overflow: visible !important;
-    background: var(--cream) !important;
-    color: var(--ink);
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-  }
-  body.is-locked { overflow: visible; }
-  .cover, .lang-switch, .music-toggle, .modal, .links, .scroll-cue,
-  .confetti, .easel-crown, .easel-legs { display: none !important; }
-  .hero-names span { opacity: 1 !important; animation: none !important; }
-  .reveal { opacity: 1 !important; transform: none !important; }
-  .scroll { opacity: 1 !important; }
-  .scroll-paper {
-    max-height: none !important;
-    clip-path: none !important;
-  }
-  .scroll-inner {
-    opacity: 1 !important;
-    transform: none !important;
-  }
-  .roller--bottom { transform: none !important; }
-  .hero, .venue, .story, .std, .ceremonies, .closing,
-  .scroll-section, .scroll, .family-intro, .family-details,
-  .cer-grid, .cer-card, .easel-board, .site-footer {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-  .hero {
-    height: 260mm;
-    min-height: 260mm;
-    page-break-after: always;
-  }
-  .story-sticky {
-    position: relative;
-    top: 0;
-    height: auto;
-    overflow: visible;
-  }
-  .story-track {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12mm;
-    width: 100%;
-    padding: 10mm 0;
-    transform: none !important;
-  }
-  .story-rail { display: none; }
-  .frame { padding-top: 8mm; break-inside: avoid; page-break-inside: avoid; }
-  .frame::before, .frame::after, .frame-nail { display: none; }
-  .frame-box { width: 100% !important; height: auto; min-height: 65mm; }
-  .frame-photo { height: 55mm; }
-  .frame-photo img { width: 100%; height: 100%; object-fit: cover; }
-  .std, .venue, .scroll-section, .ceremonies, .closing { width: 100%; }
-  .site-footer { page-break-before: avoid; }
 }
