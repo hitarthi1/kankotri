@@ -17,13 +17,14 @@ window.INVITATION = {
 
   /* Language switch shown in the top-left corner (remove an entry to hide it) */
   languages: [
-    { label: "English", href: "index.html" },
-    { label: "ગુજરાતી", href: "index-gu.html" }
+    { label: "English", href: "english.html" },
+    { label: "ગુજરાતી", href: "gujarati.html" }
   ],
 
-  /* Footer — the year is added automatically */
+  /* Footer */
   footer: {
     show: true,
+    copyrightYear: 2027,
     copyrightName: "Hitarthi & Rutvik",
     poweredText: "Powered and secured by {brand}.",
     brand: "RUHI"
@@ -154,7 +155,7 @@ window.INVITATION = {
         "Please keep this invitation safe and read it carefully, line by line, so no detail is missed. Nature has blessed us with this special moment.",
         "We are eagerly waiting for you. Please join us to celebrate our sister's wedding!"
       ],
-      names: ["Het", "Devanshi", "Vaidehi", "Param", "Vraj","Vrund","Snehi","Ansh"]
+      names: ["Het", "Devanshi", "Vaidehi", "Param", "Vraj","Hast","Vrund","Snehi","Ansh"]
     },
     groups: [
       {
@@ -171,7 +172,8 @@ window.INVITATION = {
             "Shri Vikasbhai Dwarkadas Patel",
             "Shri Suhasbhai Trikamlal Patel",
             "Shri Parthbhai Bharatbhai Patel",
-            "Shri Neel Bharatbhai Patel"
+            "Shri Neel Bharatbhai Patel",
+            "Shri Het Pankajkumar Patel"
           ]
         ]
       },
@@ -253,6 +255,7 @@ window.INVITATION = {
     quickLinksLabel: "Quick links",
     instagramLabel: "Instagram",
     mapLabel: "Open map",
+    mapLocationLabel: "Google Location",
     calendarLabel: "Add to calendar",
     venueAlt: "Wedding venue",
     logoAlt: "Logo",

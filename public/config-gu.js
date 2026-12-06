@@ -12,19 +12,20 @@
  */
 window.INVITATION = {
   /* Browser tab title and page language */
-  pageTitle: "હિતાર્થી અને રુત્વિક — લગ્નોત્સવ આમંત્રણ",
+  pageTitle: "હિતાર્થી અને ઋત્વિક — લગ્નોત્સવ આમંત્રણ",
   lang: "gu",
 
   /* Language switch shown in the top-left corner (remove an entry to hide it) */
   languages: [
-    { label: "English", href: "index.html" },
-    { label: "ગુજરાતી", href: "index-gu.html" }
+    { label: "English", href: "english.html" },
+    { label: "ગુજરાતી", href: "gujarati.html" }
   ],
 
-  /* Footer — the year is added automatically */
+  /* Footer */
   footer: {
     show: true,
-    copyrightName: "હિતાર્થી & રુત્વિક",
+    copyrightYear: 2027,
+    copyrightName: "હિતાર્થી & ઋત્વિક",
     poweredText: "{brand} દ્વારા સુરક્ષિત.",
     brand: "RUHI"
   },
@@ -50,7 +51,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
-    message: "આપ સૌને હિતાર્થી અને રુત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
+    message: "આપ સૌને હિતાર્થી અને ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
     buttonText: "ખોલવા માટે ટેપ કરો",
     guestPrefix: "પ્રિય",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -71,7 +72,7 @@ window.INVITATION = {
   hero: {
     show: true,
     brideName: "હિતાર્થી",
-    groomName: "રુત્વિક",
+    groomName: "ઋત્વિક",
     joiner: "&",
     backgroundImage: ""            // e.g. "images/mandap.jpg"
   },
@@ -91,7 +92,7 @@ window.INVITATION = {
         grandparents: ["શ્રી મોહનલાલ પુંજીરામ પટેલ", "અ.સૌ. કાંતાબેન મોહનલાલ પટેલ"]
       },
       {
-        title: "ચિ. રુત્વિક",
+        title: "ચિ. ઋત્વિક",
         relation: "પુત્ર",
         parents: ["શ્રી. દિલીપભાઈ મોહનભાઈ પટેલ", "અ.સૌ. ભાવનાબેન દિલીપભાઈ પટેલ"],
         residence: "સંડેર નિવાસી (હાલ અમદાવાદ)",
@@ -154,7 +155,7 @@ window.INVITATION = {
         "પત્રિકા લેજો સંભાળી, જો જો પડી ના જાય, ધીરે ધીરે વાંચો, લીટી રહી ના જાય, સમયની ઘડી છે ન્યારી, કુદરતની કૃપા છે પ્યારી,",
         "અમે રાહ જોઈ રહ્યા છીએ તમારી, તો પછી કરો ને અમારી બહેનના લગ્નમાં આવવાની તૈયારી...."
       ],
-      names: ["હેત", "દેવાંશી", "વૈદેહી", "પરમ", "વ્રજ", "વૃંદ", "સ્નેહી", "અંશ"]
+      names: ["હેત", "દેવાંશી", "વૈદેહી", "પરમ", "વ્રજ","હસ્ત", "વૃંદ", "સ્નેહી", "અંશ"]
     },
     groups: [
       {
@@ -172,7 +173,8 @@ window.INVITATION = {
             "શ્રી વિકાસભાઈ દ્વારકાદાસ પટેલ",
             "શ્રી સુહાસભાઈ ત્રિકમલાલ પટેલ",
             "શ્રી પાર્થ ભરતભાઈ પટેલ",
-            "શ્રી નીલ ભરતભાઈ પટેલ"
+            "શ્રી નીલ ભરતભાઈ પટેલ",
+            "શ્રી હેત પંકજકુમાર પટેલ"
           ]
         ]
       },
@@ -255,6 +257,7 @@ window.INVITATION = {
     quickLinksLabel: "ઝડપી લિંક્સ",
     instagramLabel: "ઇન્સ્ટાગ્રામ",
     mapLabel: "નકશો ખોલો",
+    mapLocationLabel: "Google Location",
     calendarLabel: "કેલેન્ડરમાં ઉમેરો",
     venueAlt: "લગ્ન સ્થળ",
     logoAlt: "લોગો",

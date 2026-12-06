@@ -264,11 +264,33 @@
     }
     if (!parts.length) return "";
     var last = parts[parts.length - 1].replace(/\.(html?|php)$/i, "");
-    if (last && !/^(index|index-gu)$/.test(last)) {
+    if (last && !/^(index|index-gu|english|gujarati)$/.test(last)) {
       try { return decodeURIComponent(last).replace(/[-_]+/g, " ").trim().slice(0, 80); }
       catch (_) { return ""; }
     }
     return "";
+  }
+
+  function scrollToElement(element, duration) {
+    if (!element) return;
+    if (reduceMotion) {
+      element.scrollIntoView({ behavior: "auto", block: "start" });
+      return;
+    }
+
+    var startY = window.scrollY;
+    var targetY = startY + element.getBoundingClientRect().top;
+    var startTime = null;
+    function step(time) {
+      if (startTime === null) startTime = time;
+      var progress = Math.min((time - startTime) / duration, 1);
+      var eased = progress < .5
+        ? 4 * progress * progress * progress
+        : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+      window.scrollTo(0, startY + (targetY - startY) * eased);
+      if (progress < 1) window.requestAnimationFrame(step);
+    }
+    window.requestAnimationFrame(step);
   }
 
   function renderCover() {
@@ -312,14 +334,17 @@
         guestLine +
         '<p class="cover-message">' + esc(c.message) + "</p>" +
         inviterBlock +
-        '<button class="btn" type="button" id="openBtn">' + esc(c.buttonText) + "</button>" +
+        '<div class="cover-open-prompt"><button class="btn" type="button" id="openBtn">' + esc(c.buttonText) + "</button></div>" +
       "</div>";
     $("#openBtn").addEventListener("click", function () {
+      playMusic();
       host.classList.add("is-open");
       document.body.classList.remove("is-locked");
       document.body.classList.add("is-opened");
-      window.scrollTo(0, 0);
-      playMusic();
+      window.setTimeout(function () {
+        var firstSection = $(".scroll-section", $("#app"));
+        scrollToElement(firstSection, 2600);
+      }, reduceMotion ? 0 : 2100);
       setTimeout(function () { host.classList.add("is-gone"); }, reduceMotion ? 0 : 2100);
     });
     $("#openBtn").focus({ preventScroll: true });
@@ -457,7 +482,7 @@
     var ui = C.ui || {};
     var b = "";
     if (l.instagramUr) b += '<button class="icon-btn" type="button" data-action="instagram" aria-label="' + esc(ui.instagramLabel || "Instagram") + '">' + ICONS.instagram + "</button>";
-    if (l.mapUrl) b += '<a class="icon-btn" href="' + esc(l.mapUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(ui.mapLabel || "Open map") + '">' + ICONS.map + "</a>";
+    if (l.mapUrl) b += '<a class="icon-btn icon-btn--location" href="' + esc(l.mapUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(ui.mapLocationLabel || ui.mapLabel || "Google Location") + '"><span>' + esc(ui.mapLocationLabel || "Google Location") + "</span>" + ICONS.map + "</a>";
     if (l.calendar && l.calendar.start) b += '<button class="icon-btn" type="button" data-action="calendar" aria-label="' + esc(ui.calendarLabel || "Add to calendar") + '">' + ICONS.calendar + "</button>";
     return '<nav class="links paper" aria-label="' + esc(ui.quickLinksLabel || "Quick links") + '">' + b + "</nav>";
   }
@@ -573,7 +598,7 @@
   function renderFooter() {
     var f = C.footer || {};
     if (f.show === false) return "";
-    var year = new Date().getFullYear();
+    var year = f.copyrightYear || new Date().getFullYear();
     var brand = f.brand || "PRHitarthi";
     var text = esc(f.poweredText || "Powered and secured by {brand}.").replace("{brand}", "<strong>" + esc(brand) + "</strong>");
     return '<footer class="site-footer"><p>&copy; ' + year + (f.copyrightName ? " " + esc(f.copyrightName) : "") + "</p><p>" + text + "</p></footer>";
