@@ -94,7 +94,7 @@ window.INVITATION = {
       {
         title: "Rutvik",
         relation: "Beloved Son of",
-        parents: ["Shri. Dilipbhai Mohanbhai Patel", "Smt. Bhavnaben Dilipbhai Patel"],
+        parents: ["Shri. Dilipbhai Mohanbhai Patel", "Smt. Bhavanaben Dilipbhai Patel"],
         residence: "Sander resident (currently in Ahmedabad)",
         grandRelation: "Grandson of",
         grandparents: ["Shri. Mohanlal Patel", "Smt. Narmada Patel"]
