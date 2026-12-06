@@ -56,7 +56,15 @@ window.INVITATION = {
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
     flowerImage: "",               // optional custom flower sprig art
     ganeshImage: "images/ganeshji-photo.jpg",
-    bhavaniImage: "images/bhavani-maa.png"
+    bhavaniImage: "images/bhavani-maa.png",
+    inviter: {
+      label: "Hosts",
+      names: ["Shri Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
+      contacts: [
+        { address: "34, Rambag Society, Balisana, Patan", phone: "9979255885" },
+        { address: "34, Maruti Anand Township, Chitra, Bhavnagar", phone: "7043694646" }
+      ]
+    }
   },
 
   /* ---------- 2. Hero ---------- */

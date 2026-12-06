@@ -277,6 +277,28 @@
     if (!on(c)) { host.classList.add("is-gone"); document.body.classList.remove("is-locked"); document.body.classList.add("is-opened"); return; }
     var guestName = getGuestName();
     var guestLine = guestName ? "<span class=\"cover-guest\">" + esc(c.guestPrefix ? c.guestPrefix + " " : "") + esc(guestName) + "</span>" : "";
+    var inviterBlock = c.inviter
+      ? '<div class="cover-inviter">' +
+        '<p class="cover-inviter-label">' + esc(c.inviter.label) + "</p>" +
+        '<div class="cover-inviter-names">' +
+        (c.inviter.names || []).map(function (name) {
+          return "<p>" + esc(name) + "</p>";
+        }).join("") +
+        "</div>" +
+        '<div class="cover-contacts">' +
+        (c.inviter.contacts || []).map(function (contact) {
+          return '<p class="cover-contact">' + esc(contact.address) + "</p>";
+        }).join("") +
+        "</div>" +
+        '<div class="cover-phone-numbers">' +
+        (c.inviter.contacts || []).map(function (contact) {
+          var phone = String(contact.phone || "");
+          var tel = phone.replace(/[^\d+]/g, "");
+          return phone ? '<a href="tel:' + esc(tel) + '">' + esc(phone) + "</a>" : "";
+        }).filter(Boolean).join('<span aria-hidden="true">·</span>') +
+        "</div>" +
+        "</div>"
+      : "";
     var coverDeities =
       imgOr(c.ganeshImage, "", "Ganeshji", "cover-deity cover-deity--ganesh") +
       imgOr(c.bhavaniImage, "", "Maa Bhavani", "cover-deity cover-deity--bhavani");
@@ -289,6 +311,7 @@
         '<p class="cover-blessing">' + esc(c.blessing) + "</p>" +
         guestLine +
         '<p class="cover-message">' + esc(c.message) + "</p>" +
+        inviterBlock +
         '<button class="btn" type="button" id="openBtn">' + esc(c.buttonText) + "</button>" +
       "</div>";
     $("#openBtn").addEventListener("click", function () {

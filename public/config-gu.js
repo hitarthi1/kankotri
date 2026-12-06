@@ -56,7 +56,15 @@ window.INVITATION = {
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
     flowerImage: "",               // optional custom flower sprig art
     ganeshImage: "images/ganeshji-photo.jpg",
-    bhavaniImage: "images/bhavani-maa.png"
+    bhavaniImage: "images/bhavani-maa.png",
+    inviter: {
+      label: "નિમંત્રક",
+      names: ["શ્રી પંકજકુમાર મોહનલાલ પટેલ", "શ્રીમતી તૃપ્તિબેન પંકજકુમાર પટેલ"],
+      contacts: [
+        { address: "34, રામબાગ સોસાયટી, બાલીસણા, પાટણ", phone: "9979255885" },
+        { address: "34, મારુતિ આનંદ ટાઉનશિપ, ચિત્રા, ભાવનગર", phone: "7043694646" }
+      ]
+    }
   },
 
   /* ---------- 2. Hero ---------- */
