@@ -17,6 +17,7 @@ export const invitation = {
   ],
   ceremonies: [
     ['Mandap', 'Rudraksh Party Plot, Surat.', 'Fri, 11 Dec 2026', '01:00 PM', 'https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6'],
+    ['Ganesh Sthapana', 'Rudraksh Party Plot, Surat.', 'Fri, 12 Feb 2027', '12:30 PM', 'https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6'],
     ['Haldi', 'Rudraksh Party Plot, Surat.', 'Fri, 11 Dec 2026', '3:00 PM', 'https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6'],
     ['Sangeet', 'Rudraksh Party Plot, Surat.', 'Fri, 11 Dec 2026', '8:00 PM', 'https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6'],
     ['Baarat Begin', 'Mayur Motors, Canal road, Surat.', 'Sat, 12 Dec 2026', '3:00 PM', 'https://maps.app.goo.gl/5bQri465XPbAqst5A'],

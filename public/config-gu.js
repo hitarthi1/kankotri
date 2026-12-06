@@ -50,7 +50,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
-    message: "આપ સૌને રુત્વિક અને હિતાર્થીના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
+    message: "આપ સૌને હિતાર્થી અને રુત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
     buttonText: "ખોલવા માટે ટેપ કરો",
     guestPrefix: "પ્રિય",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -69,22 +69,22 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
-    intro: "સર્વે જણાવવાનું કે અમારી કુળદેવી શ્રી ખમલાઈ માતાજીની અખંડ કૃપાથી\nઅંતરના હરખથી ભીંજવાતા અવસરના ચોઘડિયા રચાયા છે...\nમહુવા નિવાસી (હાલ પાટણ)",
-    details: "સાણંદ નિવાસી (હાલ અમદાવાદ)\nઅ.સૌ. વૈશાલબેન તથા શ્રી વર્ધમાનકુમાર રણછોડલાલ પટેલની સુપુત્રી\nસાથે સંવત ૨૦૮૨ ને વૈશાખ વદ-પાંચમને ગુરુવાર, તા. ૭-૫-૨૦૨૬ ના શુભ દિવસે અગ્નિદેવની\nસાક્ષીએ વૈદિક મંત્રોચ્ચાર અને શાસ્ત્રોક્ત વિધિ મુજબ લગ્નના પવિત્ર બંધને બંધાઈ તે શુભ પ્રસંગે\nનવયુગલને આશીર્વાદ આપવા પધારી શોભામાં અભિવૃદ્ધિ કરશો જી...",
+    intro: "સહર્ષ  જણાવવાનું કે અમારા કુળદેવી શ્રી ભવાની માતાજીની અસીમ કૃપાથી\nઅંતરના હરખથી ભીંજવાતા અવસરના ચોઘડિયા રણક્યા  છે...\nબાલીસણા  નિવાસી (હાલ ભાવનગર)",
+    details: "સંડેર નિવાસી (હાલ અમદાવાદ)\nસાથે સંવત ૨૦૮૩ ને મહા સુદ છઠને શુક્રવાર, તા. ૧૨-૦૨-૨૦૨૭ ના શુભ દિવસે અગ્નિદેવની\nસાક્ષીએ વૈદિક મંત્રોચ્ચાર અને શાસ્ત્રોક્ત વિધિ મુજબ લગ્નના પવિત્ર બંધને બંધાઈ તે શુભ પ્રસંગે\nનવયુગલને આશીર્વાદ આપવા પધારી શોભામાં અભિવૃદ્ધિ કરશો જી...",
     people: [
             {
-        title: "ચી. હિતાર્થી",
+        parents: ["શ્રી. પંકજકુમાર મોહનલાલ પટેલ", "અ.સૌ. તૃપ્તિ બેન પંકજકુમાર પટેલ"],
+        title: "ચિ. હિતાર્થી",
         relation: "પુત્રી",
-        parents: ["શ્રી. પંકજકુમાર મોહનલાલ પટેલ", "શ્રીમતી ત્રુપ્તિબેન પંકજકુમાર પટેલ"],
         grandRelation: "પૌત્રી",
-        grandparents: ["શ્રી મોહનલાલ પુંજીરામ પટેલ", "શ્રીમતી કાંતાબેન મોહનલાલ પટેલ"]
+        grandparents: ["શ્રી મોહનલાલ પુંજીરામ પટેલ", "અ.સૌ. કાંતાબેન મોહનલાલ પટેલ"]
       },
       {
-        title: "ચી. રુત્વિક",
+        title: "ચિ. રુત્વિક",
         relation: "પુત્ર",
-        parents: ["શ્રી. દિલીપભાઈ મોહનભાઈ પટેલ", "શ્રીમતી ભાવનાબેન દિલીપભાઈ પટેલ"],
+        parents: ["શ્રી. દિલીપભાઈ મોહનભાઈ પટેલ", "અ.સૌ. ભાવનાબેન દિલીપભાઈ પટેલ"],
         grandRelation: "પૌત્ર",
-        grandparents: ["શ્રી. મોહનલાલ પટેલ", "શ્રીમતી નર્મદાબેન પટેલ"]
+        grandparents: ["શ્રી. મોહનલાલ પટેલ", "અ.સૌ.  નર્મદાબેન પટેલ"]
       }
 
     ]
@@ -97,7 +97,7 @@ window.INVITATION = {
     day: "12",
     month: "FEB",
     year: "2027",
-    caption: "સંવત ૨૦૮૨ ને વૈશાખ વદ-પાંચમને ગુરુવાર"
+    caption: "સંવત ૨૦૮૩ ને મહા સુદ છઠને શુક્રવાર"
   },
 
   /* ---------- 5. Venue picture ---------- */
@@ -121,14 +121,15 @@ window.INVITATION = {
 
   /* ---------- 7. Ceremonies ---------- */
   ceremonies: {
-    show: true,
-    heading: "સમારંભો",
+    show: true, 
+    heading: "સમારંભો", 
     events: [
-      { name: "મંડપ",             venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 11 ડિસેમ્બર 2026", time: "01:00 PM", image: "" },
-      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                       time: "",         image: "images/bhojan.svg" },
-      { name: "જાન આગમન",         venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શનિ, 12 ડિસેમ્બર 2026", time: "3:00 PM",  image: "images/baarat.png" },
-      { name: "હસ્ત મેળાપ",        venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શનિ, 12 ડિસેમ્બર 2026", time: "6:30 PM",  image: "images/wedding.png" },
-      { name: "કન્યા વિદાય",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                       time: "",         image: "images/kanya-vidai.svg" }
+      { name: "ગણેશ સ્થાપના ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
+      { name: "મંડપ મુહુર્ત",             venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
+      { name: "જાન આગમન",         venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 10:00 ",  image: "images/baarat.png" },
+      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15", image: "images/bhojan.svg" },
+      { name: "હસ્ત મેળાપ",        venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:30",  image: "images/wedding.png" },
+      { name: "કન્યા વિદાય",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "બપોરે 2:00",         image: "images/kanya-vidai.svg" }
     ]
   },
 
@@ -139,26 +140,27 @@ window.INVITATION = {
       heading: "મીઠો ટહુકો",
       paragraphs: [
         "પત્રિકા લેજો સંભાળી, જો જો પડી ના જાય, ધીરે ધીરે વાંચો, લીટી રહી ના જાય, સમયની ઘડી છે ન્યારી, કુદરતની કૃપા છે પ્યારી,",
-        "અમને રાહ જોઈ રહ્યા છીએ તમારી, તો પછી કરો ને અમારી ફોઈ / માસીના લગ્નમાં આવવાની તૈયારી...."
+        "અમે રાહ જોઈ રહ્યા છીએ તમારી, તો પછી કરો ને અમારી બહેનના લગ્નમાં આવવાની તૈયારી...."
       ],
-      names: ["હર્ષ", "ભાગ્ય", "નિવાન", "વિહાના", "કાયરા", "નિહિત", "નિરવી", "વિરાયા"]
+      names: ["હેત", "દેવાંશી", "વૈદેહી", "પરમ", "વ્રજ", "વૃંદ", "સ્નેહી", "અંશ"]
     },
     groups: [
       {
         heading: "સ્નેહાધીન",
         columns: [
           [
-            "શ્રી વિઠ્ઠલભાઈ રણછોડલાલ પટેલ",
-            "સ્વ. હસમુખભાઈ રણછોડલાલ પટેલ",
-            "શ્રી દિલીપભાઈ વિઠ્ઠલભાઈ પટેલ",
-            "શ્રી જયેશકુમાર હસમુખભાઈ પટેલ",
-            "શ્રી નિતેશકુમાર હસમુખભાઈ પટેલ"
+            "સ્વ. દ્વારકાદાસ પુંજીરામ પટેલ",
+            "શ્રી મોહનલાલ પુંજીરામ પટેલ",
+            "સ્વ. ત્રિકમલાલ પુંજીરામ પટેલ",
+            "સ્વ. પ્રવીણભાઈ દ્વારકાદાસ પટેલ",
+            "શ્રી ભરતભાઈ દ્વારકાદાસ પટેલ",
+            
           ],
           [
-            "શ્રી ચૈતનિકુમાર દિલીપભાઈ પટેલ",
-            "શ્રી ધૈર્ય અશોકકુમાર પટેલ",
-            "શ્રી હર્ષ જયેશકુમાર પટેલ",
-            "શ્રી વિવાન નિતેશકુમાર પટેલ"
+            "શ્રી વિકાસભાઈ દ્વારકાદાસ પટેલ",
+            "શ્રી સુહાસભાઈ ત્રિકમલાલ પટેલ",
+            "શ્રી પાર્થ ભરતભાઈ પટેલ",
+            "શ્રી નીલ ભરતભાઈ પટેલ"
           ]
         ]
       },
@@ -166,14 +168,17 @@ window.INVITATION = {
         heading: "દર્શનાભિલાષી",
         columns: [
           [
-            "અ.સૌ. વિમલાબેન વિઠ્ઠલભાઈ પટેલ",
-            "ગં.સ્વ. જ્યોત્સનાબેન હસમુખભાઈ પટેલ",
-            "અ.સૌ. કેતલાબેન દિલીપભાઈ પટેલ"
+            "સ્વ. પશીબેન દ્વારકાદાસ પટેલ",
+            "અ.સૌ. કાંતાબેન મોહનલાલ પટેલ",
+            "ગં.સ્વ. મધુબેન ત્રિકમલાલ પટેલ",
+            "ગં.સ્વ. સવિતાબેન પ્રવીણભાઈ પટેલ",
+            "અ.સૌ. રંજનબેન ભરતભાઈ પટેલ",
           ],
           [
-            "અ.સૌ. બિનાબેન જયેશકુમાર પટેલ",
-            "અ.સૌ. નિલમબેન નિતેશકુમાર પટેલ",
-            "અ.સૌ. શ્રેયાબેન ચૈતનિકુમાર પટેલ"
+            "અ.સૌ. મીનાબેન વિકાસભાઈ પટેલ",
+            "અ.સૌ. પૂજાબેન સુહાસભાઈ પટેલ",
+            "અ.સૌ. હેનિલ પાર્થ પટેલ",
+            "પૂજા નીલ પટેલ"
           ]
         ]
       },
@@ -181,12 +186,13 @@ window.INVITATION = {
         heading: "સ્વાગતોત્સુક",
         columns: [
           [
-            "દક્ષાબેન મુકેશકુમાર પટેલ",
-            "કિરણબેન વિપિનકુમાર પટેલ"
+            "સોનલબેન અમિતકુમાર પટેલ",
+            "ઉર્મિલાબેન કનૈયાલાલ પટેલ",
+            
           ],
           [
-            "ભાવનાબેન દિલીપકુમાર પટેલ",
-            "વિશા ચિંતનકુમાર ગાંધી"
+            "રૂપલબેન ચંદ્રેશકુમાર પટેલ",
+            "બીનાબેન જયેશકુમાર પટેલ",
           ]
         ]
       }
@@ -225,7 +231,7 @@ window.INVITATION = {
   /* ---------- 11. Closing ---------- */
   closing: {
     show: true,
-    message: "તમારી હાજરી અમારા માટે વિશ્વથી વધુ મહત્વપૂર્ણ છે",
+    message: "તમારી હાજરી અમારા માટે સૌથી વધારે મહત્વપૂર્ણ છે",
     backgroundImage: ""            // e.g. "images/palace-sunset.jpg"
   },
 

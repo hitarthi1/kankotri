@@ -50,7 +50,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "श्री गणेशाय नमः",
-    message: "We cordially invite you to grace the auspicious occasion of the marriage of...",
+    message: "We cordially invite you to grace the auspicious occasion of the marriage of Hitarthi & Rutvik",
     buttonText: "Tap to open",
     guestPrefix: "Dear",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -69,19 +69,19 @@ window.INVITATION = {
   /* ---------- 3. Family scrolls ---------- */
   families: {
     show: true,
-    intro: "We would like to inform everyone that, by the grace of our family deity, Shri Khamlai Mataji, an auspicious time has been set for this joyful occasion...\nMahuva resident (currently in Patan)",
-    details: "Sanand resident (currently in Ahmedabad)\nDaughter of Vaishaliben and Shri Vardhamankumar Ranchhodlal Patel\nOn the auspicious day of Thursday, 7 May 2026 (Vaishakh Vad Panchami, Vikram Samvat 2082), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
+    intro: "We would like to inform everyone that, by the grace of our family deity, Shri Bhavani Mataji, an auspicious time has been set for this joyful occasion...\nBalisana resident (currently in Bhavnagar)",
+    details: "Sander resident (currently in Ahmedabad)\nOn the auspicious day of Thursday, 7 May 2026 (Vaishakh Vad Panchami, Vikram Samvat 2082), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
     people: [
             {
-        title: "Chi. Hitarthi",
-        relation: "Daughter of",
+        title: "Hitarthi",
+        relation: "Beloved Daughter of",
         parents: ["Shri. Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
         grandRelation: "Granddaughter of",
         grandparents: ["Shri Mohanlal Punjiram Patel", "Smt. Kantaben Mohanlal Patel"]
       },
       {
-        title: "Chi. Rutvik",
-        relation: "Son of",
+        title: "Rutvik",
+        relation: "Beloved Son of",
         parents: ["Shri. Dilipbhai Mohanbhai Patel", "Smt. Bhavnaben Dilipbhai Patel"],
         grandRelation: "Grandson of",
         grandparents: ["Shri. Mohanlal Patel", "Smt. Narmada Patel"]
@@ -97,7 +97,7 @@ window.INVITATION = {
     day: "12",
     month: "FEB",
     year: "2027",
-    caption: "Vikram Samvat 2082, Vaishakh Vad Panchami, Thursday"
+    caption: "\nVikram Samvat 2083, Vaishakh Vad Panchami, Thursday"
   },
 
   /* ---------- 5. Venue picture ---------- */
@@ -125,6 +125,7 @@ window.INVITATION = {
     heading: "Ceremonies",
     events: [
       { name: "Mandap",           venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 11 Dec 2026",  time: "01:00 PM", image: "" },
+      { name: "Ganesh Sthapana",  venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Fri, 12 Feb 2027", time: "12:30 PM", image: "" },
       { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                 time: "",         image: "images/bhojan.svg" },
       { name: "Jan Agaman",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "3:00 PM",  image: "images/baarat.png" },
       { name: "Hast Melap",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "6:30 PM",  image: "images/wedding.png" },
@@ -139,26 +140,35 @@ window.INVITATION = {
       heading: "A Sweet Note",
       paragraphs: [
         "Please keep this invitation safe—make sure it doesn't fall. Read it slowly, line by line, so nothing is missed. This is a special moment, blessed by nature's grace.",
-        "We are waiting for you, so get ready to join us for our aunt's wedding!"
+        "We are waiting for you, so get ready to join us for our sister's wedding!"
       ],
-      names: ["Harsh", "Bhagya", "Nivaan", "Vihana", "Kyara", "Nihit", "Nirvi", "Viraya"]
+      names: ["Het", "Devanshi", "Vaidehi", "Param", "Vraj","Vrund","Snehi","Ansh"]
     },
     groups: [
       {
         heading: "With Love",
         columns: [
           [
-            "Shri Viththalbhai Ranchhodlal Patel",
-            "Late Hasmukhbhai Ranchhodlal Patel",
-            "Shri Dilipbhai Viththalbhai Patel",
-            "Shri Jayeshkumar Hasmukhbhai Patel",
-            "Shri Niteshkumar Hasmukhbhai Patel"
+            "Late Dwarkadas Punjiram Patel",
+            "Shri Mohanlal Punjiram Patel",
+            "Late Trikamlal Punjiram Patel",
+            "Late Pravinbhai Dwarkadas Patel",
+            "Shri Bharatbhai Dwarkadas Patel",
+            "Shri Vikasbhai Dwarkadas Patel",
+            "Shri Suhasbhai Trikamlal Patel",
+            "Shri Parthbhai Bharatbhai Patel",
+            "Shri Neel Bharatbhai Patel"
           ],
           [
-            "Shri Chaitanikumar Dilipbhai Patel",
-            "Shri Dhairya Ashokkumar Patel",
-            "Shri Harsh Jayeshkumar Patel",
-            "Shri Vivaan Niteshkumar Patel"
+            "Late Pashiben Dwarkadas Patel",
+            "Smt. Kantaben Mohanlal Patel",
+            "Madhuben Trikamlal Patel",
+            "Late Savitaben Pravinbhai Patel",
+            "Smt. Ranjanben Bharatbhai Patel",
+            "Smt. Mmeenaben Vikasbhai Patel",
+            "Smt. Poojaben Suhasbhai Patel",
+            "Smt. Henil Parthbhai Patel",
+            "Smt. Neel Patel"
           ]
         ]
       },
@@ -181,12 +191,12 @@ window.INVITATION = {
         heading: "Eager to Welcome You",
         columns: [
           [
-            "Dakshaben Mukeshkumar Patel",
-            "Kiranben Vipinkumar Patel"
+            "Het Pankajkumar Patel",
+            "Pankajkumar Mohanlal Patel",
           ],
           [
-            "Bhavnaben Dilipkumar Patel",
-            "Visha Chintankumar Gandhi"
+            "Param Amitkumar Patel",
+            "Sonal Amitkumar Patel"
           ]
         ]
       }
@@ -225,7 +235,7 @@ window.INVITATION = {
   /* ---------- 11. Closing ---------- */
   closing: {
     show: true,
-    message: "Your Presence Means the World to Us",
+    message: "Your Presence Means the Everything to Us",
     backgroundImage: ""            // e.g. "images/palace-sunset.jpg"
   },
 

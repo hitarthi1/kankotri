@@ -27,7 +27,7 @@ const story = i.story.map(([tag,text])=>`
 
 const ceremonies = i.ceremonies.map(([name,place,date,time,mapUrl],index)=>`
   <article class="ceremony-card reveal" data-reveal>
-    <div class="ceremony-icon">${['♢','✿','♫','♬','♥'][index]}</div>
+    <div class="ceremony-icon">${['♢','✿','♫','♬','♥','❋'][index]}</div>
     <h3>${name}</h3>
     <a href="${mapUrl}" target="_blank" rel="noreferrer"><span>⌖</span>${place}</a>
     <div class="ceremony-time"><span>${date}</span><b>${time}</b></div>
