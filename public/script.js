@@ -224,6 +224,7 @@
   var ICONS = {
     speakerOn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>',
     speakerOff: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6M16 9l6 6"/></svg>',
+    print: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',
     wreath: function (inner) {
       var leaves = "";
@@ -481,7 +482,8 @@
     if (!on(l)) return "";
     var ui = C.ui || {};
     var b = "";
-    if (l.instagramUr) b += '<button class="icon-btn" type="button" data-action="instagram" aria-label="' + esc(ui.instagramLabel || "Instagram") + '">' + ICONS.instagram + "</button>";
+    b += '<button class="icon-btn icon-btn--print" type="button" data-action="print" aria-label="' + esc(ui.printLabel || "Save or print PDF") + '"><span>' + esc(ui.printLabel || "Save PDF") + "</span>" + ICONS.print + "</button>";
+    if (l.instagramUrl) b += '<button class="icon-btn" type="button" data-action="instagram" aria-label="' + esc(ui.instagramLabel || "Instagram") + '">' + ICONS.instagram + "</button>";
     if (l.mapUrl) b += '<a class="icon-btn icon-btn--location" href="' + esc(l.mapUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(ui.mapLocationLabel || ui.mapLabel || "Google Location") + '"><span>' + esc(ui.mapLocationLabel || "Google Location") + "</span>" + ICONS.map + "</a>";
     if (l.calendar && l.calendar.start) b += '<button class="icon-btn" type="button" data-action="calendar" aria-label="' + esc(ui.calendarLabel || "Add to calendar") + '">' + ICONS.calendar + "</button>";
     return '<nav class="links paper" aria-label="' + esc(ui.quickLinksLabel || "Quick links") + '">' + b + "</nav>";
@@ -551,7 +553,9 @@
 
     $all("[data-action]").forEach(function (b) {
       b.addEventListener("click", function () {
-        if (b.getAttribute("data-action") === "instagram") openInstagram();
+        var action = b.getAttribute("data-action");
+        if (action === "instagram") openInstagram();
+        else if (action === "print") window.print();
         else downloadIcs();
       });
     });

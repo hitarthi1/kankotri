@@ -259,6 +259,7 @@ window.INVITATION = {
     mapLabel: "નકશો ખોલો",
     mapLocationLabel: "Google Location",
     calendarLabel: "કેલેન્ડરમાં ઉમેરો",
+    printLabel: "PDF સાચવો",
     venueAlt: "લગ્ન સ્થળ",
     logoAlt: "લોગો",
     mapForPrefix: "નકશો ખોલો",
