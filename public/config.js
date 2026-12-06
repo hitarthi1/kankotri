@@ -70,7 +70,7 @@ window.INVITATION = {
   families: {
     show: true,
     intro: "We would like to inform everyone that, by the grace of our family deity, Shri Bhavani Mataji, an auspicious time has been set for this joyful occasion...\nBalisana resident (currently in Bhavnagar)",
-    details: "Sander resident (currently in Ahmedabad)\nOn the auspicious day of Thursday, 7 May 2026 (Vaishakh Vad Panchami, Vikram Samvat 2082), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
+    details: "Sander resident (currently in Ahmedabad)\nOn the auspicious Friday, 12 February 2027 (Maha Sud Shashti, Vikram Samvat 2083), the couple will be joined in the sacred bond of marriage before Agnidev, amid Vedic chants and traditional rites.\nPlease join us to bless the couple and grace the occasion...",
     people: [
             {
         title: "Hitarthi",
@@ -97,7 +97,7 @@ window.INVITATION = {
     day: "12",
     month: "FEB",
     year: "2027",
-    caption: "\nVikram Samvat 2083, Vaishakh Vad Panchami, Thursday"
+    caption: "\nVikram Samvat 2083, Maha Sud Shashti, Friday"
   },
 
   /* ---------- 5. Venue picture ---------- */
@@ -124,12 +124,12 @@ window.INVITATION = {
     show: true,
     heading: "Ceremonies",
     events: [
-      { name: "Mandap",           venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 11 Dec 2026",  time: "01:00 PM", image: "" },
-      { name: "Ganesh Sthapana",  venue: "Rudraksh Party Plot, Surat.", mapLink: "https://maps.app.goo.gl/Qk6Yjz8geCUaD9Hb6", date: "Fri, 12 Feb 2027", time: "12:30 PM", image: "" },
-      { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                 time: "",         image: "images/bhojan.svg" },
-      { name: "Jan Agaman",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "3:00 PM",  image: "images/baarat.png" },
-      { name: "Hast Melap",       venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Sat, 12 Dec 2026", time: "6:30 PM",  image: "images/wedding.png" },
-      { name: "Kanya Vidai",      venue: "Kausar - Banquet Hall Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "",                 time: "",         image: "images/kanya-vidai.svg" }
+      { name: "Ganesh Sthapana",  venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "06:30 AM", image: "" },
+      { name: "Mandap Muhurat",   venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "07:00 AM", image: "" },
+      { name: "Jan Agaman",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "10:00 AM", image: "images/baarat.png" },
+      { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "11:15 AM", image: "images/bhojan.svg" },
+      { name: "Hast Melap",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "11:30 AM", image: "images/wedding.png" },
+      { name: "Kanya Vidai",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "02:00 PM", image: "images/kanya-vidai.svg" }
     ]
   },
 
@@ -153,22 +153,13 @@ window.INVITATION = {
             "Shri Mohanlal Punjiram Patel",
             "Late Trikamlal Punjiram Patel",
             "Late Pravinbhai Dwarkadas Patel",
-            "Shri Bharatbhai Dwarkadas Patel",
+            "Shri Bharatbhai Dwarkadas Patel"
+          ],
+          [
             "Shri Vikasbhai Dwarkadas Patel",
             "Shri Suhasbhai Trikamlal Patel",
             "Shri Parthbhai Bharatbhai Patel",
             "Shri Neel Bharatbhai Patel"
-          ],
-          [
-            "Late Pashiben Dwarkadas Patel",
-            "Smt. Kantaben Mohanlal Patel",
-            "Madhuben Trikamlal Patel",
-            "Late Savitaben Pravinbhai Patel",
-            "Smt. Ranjanben Bharatbhai Patel",
-            "Smt. Mmeenaben Vikasbhai Patel",
-            "Smt. Poojaben Suhasbhai Patel",
-            "Smt. Henil Parthbhai Patel",
-            "Smt. Neel Patel"
           ]
         ]
       },
@@ -176,14 +167,17 @@ window.INVITATION = {
         heading: "Looking Forward to Seeing You",
         columns: [
           [
-            "Smt. Vimalaben Viththalbhai Patel",
-            "Gangaswaroop Jyotsnaben Hasmukhbhai Patel",
-            "Smt. Ketalaben Dilipbhai Patel"
+            "Late Pashiben Dwarkadas Patel",
+            "Smt. Kantaben Mohanlal Patel",
+            "Gangaswaroop Madhuben Trikamlal Patel",
+            "Gangaswaroop Savitaben Pravinbhai Patel",
+            "Smt. Ranjanben Bharatbhai Patel"
           ],
           [
-            "Smt. Binaben Jayeshkumar Patel",
-            "Smt. Nilamben Niteshkumar Patel",
-            "Smt. Shreyaben Chaitanikumar Patel"
+            "Smt. Meenaben Vikasbhai Patel",
+            "Smt. Poojaben Suhasbhai Patel",
+            "Smt. Henil Parthbhai Patel",
+            "Pooja Neel Patel"
           ]
         ]
       },
@@ -191,12 +185,12 @@ window.INVITATION = {
         heading: "Eager to Welcome You",
         columns: [
           [
-            "Het Pankajkumar Patel",
-            "Pankajkumar Mohanlal Patel",
+            "Sonalben Amitkumar Patel",
+            "Urmilaben Kaniyalal Patel"
           ],
           [
-            "Param Amitkumar Patel",
-            "Sonal Amitkumar Patel"
+            "Rupalben Chandreshkumar Patel",
+            "Binaben Jayeshkumar Patel"
           ]
         ]
       }
