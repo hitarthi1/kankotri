@@ -134,6 +134,14 @@ svg .sl { stroke: var(--leaf); fill: none; }
 .cover.is-open .cover-card { transform: translate(-50%, -50%) scale(.92); opacity: 0; }
 .cover-logo { width: 64px; height: 64px; display: grid; place-items: center; margin-bottom: 12px; }
 .cover-logo span { font-family: var(--f-deva); font-size: 50px; color: var(--gold); line-height: 1; }
+.cover-deity {
+  position: absolute; top: clamp(12px, 4vw, 20px);
+  width: clamp(42px, 6vw, 64px); height: clamp(56px, 8vw, 82px);
+  border: 2px solid var(--gold); border-radius: 8px; background: var(--ivory);
+  box-shadow: 0 4px 12px rgba(0,0,0,.18);
+}
+.cover-deity--ganesh { left: clamp(12px, 4vw, 20px); object-fit: cover; object-position: center 24%; }
+.cover-deity--bhavani { right: clamp(12px, 4vw, 20px); object-fit: cover; object-position: center 24%; }
 .cover-blessing { font-family: var(--f-deva); color: var(--maroon); font-size: 1.15rem; margin: 0 0 16px; }
 .cover-message { font-size: 1rem; color: var(--ink); margin: 0 0 22px; max-width: 26ch; }
 .cover-guest {

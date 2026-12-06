@@ -54,7 +54,9 @@ window.INVITATION = {
     buttonText: "ખોલવા માટે ટેપ કરો",
     guestPrefix: "પ્રિય",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
-    flowerImage: ""                // optional custom flower sprig art
+    flowerImage: "",               // optional custom flower sprig art
+    ganeshImage: "images/ganeshji-photo.jpg",
+    bhavaniImage: "images/bhavani-maa.png"
   },
 
   /* ---------- 2. Hero ---------- */

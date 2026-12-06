@@ -277,10 +277,14 @@
     if (!on(c)) { host.classList.add("is-gone"); document.body.classList.remove("is-locked"); document.body.classList.add("is-opened"); return; }
     var guestName = getGuestName();
     var guestLine = guestName ? "<span class=\"cover-guest\">" + esc(c.guestPrefix ? c.guestPrefix + " " : "") + esc(guestName) + "</span>" : "";
+    var coverDeities =
+      imgOr(c.ganeshImage, "", "Ganeshji", "cover-deity cover-deity--ganesh") +
+      imgOr(c.bhavaniImage, "", "Maa Bhavani", "cover-deity cover-deity--bhavani");
     host.innerHTML =
       '<div class="door door--top">' + sprig("sprig--left") + sprig("sprig--right") + "</div>" +
       '<div class="door door--bottom">' + elephant("elephant--left") + elephant("elephant--right") + "</div>" +
       '<div class="cover-card">' +
+        coverDeities +
         '<div class="cover-logo">' + imgOr(c.logoImage, "<span>" + esc(c.logoSymbol) + "</span>", "Logo") + "</div>" +
         '<p class="cover-blessing">' + esc(c.blessing) + "</p>" +
         guestLine +
