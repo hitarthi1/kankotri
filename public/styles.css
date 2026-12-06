@@ -134,16 +134,16 @@ svg .sl { stroke: var(--leaf); fill: none; }
 @keyframes cardIn { from { opacity: 0; transform: translate(-50%, -46%); } }
 .cover.is-open .cover-card { transform: translate(-50%, -50%) scale(.92); opacity: 0; }
 .cover-open-prompt {
-  animation: coverOpenNudge 2.8s var(--ease-out) 1s infinite;
+  animation: coverOpenNudge 2s var(--ease-out) infinite;
   transform-origin: center;
 }
 .cover.is-open .cover-open-prompt { animation: none; }
 @keyframes coverOpenNudge {
-  0%, 72%, 100% { transform: translateY(0) scale(1); }
-  78% { transform: translateY(-7px) scale(1.04); }
-  84% { transform: translateY(0) scale(1); }
-  90% { transform: translateY(-3px) scale(1.01); }
-  95% { transform: translateY(0) scale(1); }
+  0%, 62%, 100% { transform: translateY(0) scale(1); }
+  68% { transform: translateY(-6px) scale(1.08); }
+  76% { transform: translateY(0) scale(1); }
+  82% { transform: translateY(-3px) scale(1.04); }
+  88% { transform: translateY(0) scale(1); }
 }
 .cover-logo { width: 64px; height: 64px; display: grid; place-items: center; margin-bottom: 12px; }
 .cover-logo span { font-family: var(--f-deva); font-size: 50px; color: var(--gold); line-height: 1; }
