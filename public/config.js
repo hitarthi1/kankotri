@@ -97,7 +97,7 @@ window.INVITATION = {
     day: "12",
     month: "FEB",
     year: "2027",
-    caption: "\nVikram Samvat 2083, Maha Sud Shashti, Friday"
+    caption: "\n Vikram Samvat 2083,\n Maha Sud Shashti, Friday"
   },
 
   /* ---------- 5. Venue picture ---------- */

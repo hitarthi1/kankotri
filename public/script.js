@@ -428,7 +428,7 @@
     if (!on(l)) return "";
     var ui = C.ui || {};
     var b = "";
-    if (l.instagramUrl) b += '<button class="icon-btn" type="button" data-action="instagram" aria-label="' + esc(ui.instagramLabel || "Instagram") + '">' + ICONS.instagram + "</button>";
+    if (l.instagramUr) b += '<button class="icon-btn" type="button" data-action="instagram" aria-label="' + esc(ui.instagramLabel || "Instagram") + '">' + ICONS.instagram + "</button>";
     if (l.mapUrl) b += '<a class="icon-btn" href="' + esc(l.mapUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(ui.mapLabel || "Open map") + '">' + ICONS.map + "</a>";
     if (l.calendar && l.calendar.start) b += '<button class="icon-btn" type="button" data-action="calendar" aria-label="' + esc(ui.calendarLabel || "Add to calendar") + '">' + ICONS.calendar + "</button>";
     return '<nav class="links paper" aria-label="' + esc(ui.quickLinksLabel || "Quick links") + '">' + b + "</nav>";
