@@ -145,12 +145,12 @@ window.INVITATION = {
     show: true, 
     heading: "સમારંભો", 
     events: [
-      { name: "ગણેશ સ્થાપના ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
-      { name: "મંડપ મુહુર્ત",             venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
-      { name: "જાન આગમન",         venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 10:00 ",  image: "images/baarat.png" },
-      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15 થી આપના આગમન સુધી", image: "images/bhojan.svg", stackDateTime: true },
-      { name: "હસ્ત મેળાપ",        venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:30",  image: "images/wedding.png" },
-      { name: "કન્યા વિદાય",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "બપોરે 2:00",         image: "images/kanya-vidai.svg" }
+      { name: "ગણેશ સ્થાપના ",      venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
+      { name: "મંડપ મુહુર્ત",             venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
+      { name: "જાન આગમન",         venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 10:00 ",  image: "images/baarat.png" },
+      { name: "ભોજન સમારંભ",      venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15 થી આપના આગમન સુધી", image: "images/bhojan.svg", stackDateTime: true },
+      { name: "હસ્ત મેળાપ",        venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:30",  image: "images/wedding.png" },
+      { name: "કન્યા વિદાય",       venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "બપોરે 2:00",         image: "images/kanya-vidai.svg" }
     ]
   },
 
