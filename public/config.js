@@ -65,7 +65,7 @@ window.INVITATION = {
       names: ["Shri Pankajkumar Mohanlal Patel", "Smt. Truptiben Pankajkumar Patel"],
       contacts: [
         { address: "34, Rambag Society, Balisana, Dist Patan", phone: "9979255885" },
-        { address: "34, Maruti Anand Township, Chitra, Bhavnagar", phone: "7043694646" }
+        { address: "34, Maruti Nandan Township, Chitra, Bhavnagar", phone: "7043694646" }
       ]
     }
   },
@@ -160,7 +160,7 @@ window.INVITATION = {
         "Please keep this invitation safe and read it carefully, line by line, so no detail is missed. Nature has blessed us with this special moment.",
         "We are eagerly waiting for you. Please join us to celebrate our sister's wedding!"
       ],
-      names: ["Het", "Devanshi", "Vaidehi", "Param", "Vraj","Hast","Vrund","Snehi","Ansh"]
+      names: ["Devanshi", "Vaidehi", "Param", "Vraj","Hast","Vrund","Snehi","Ansh"]
     },
     groups: [
       {
@@ -260,7 +260,7 @@ window.INVITATION = {
     quickLinksLabel: "Quick links",
     instagramLabel: "Instagram",
     mapLabel: "Open map",
-    mapLocationLabel: "Google Location",
+    mapLocationLabel: "Location",
     calendarLabel: "Add to calendar",
     venueAlt: "Wedding venue",
     logoAlt: "Logo",

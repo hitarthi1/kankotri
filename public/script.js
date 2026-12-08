@@ -686,12 +686,12 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  function confetti(section) {
+  function confetti(section, count) {
     if (reduceMotion || !section.animate) return;
     var motif = $(".std-motif", section);
     var sr = section.getBoundingClientRect();
     var mr = motif.getBoundingClientRect();
-    for (var i = 0; i < 70; i++) {
+    for (var i = 0; i < count; i++) {
       var d = document.createElement("span");
       d.className = "confetti";
       var size = 5 + Math.random() * 9;
@@ -712,17 +712,22 @@
   function setupDateCelebration() {
     var section = $("#std");
     if (!section) return;
-    function addConfetti() {
-      if (section.getAttribute("data-confetti-started") === "true") return;
-      section.setAttribute("data-confetti-started", "true");
-      confetti(section);
+    var confettiTimer = 0;
+    function startConfetti() {
+      if (confettiTimer || reduceMotion || !section.animate) return;
+      confetti(section, 18);
+      confettiTimer = window.setInterval(function () { confetti(section, 18); }, 1600);
+    }
+    function stopConfetti() {
+      if (!confettiTimer) return;
+      window.clearInterval(confettiTimer);
+      confettiTimer = 0;
     }
     if ("IntersectionObserver" in window) {
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          addConfetti();
-          observer.disconnect();
+          if (entry.isIntersecting) startConfetti();
+          else stopConfetti();
         });
       }, { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
       observer.observe(section);
@@ -730,10 +735,8 @@
     }
     function checkVisibility() {
       var rect = section.getBoundingClientRect();
-      if (rect.top >= window.innerHeight * 0.92 || rect.bottom <= 0) return;
-      window.removeEventListener("scroll", checkVisibility);
-      window.removeEventListener("resize", checkVisibility);
-      addConfetti();
+      if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) startConfetti();
+      else stopConfetti();
     }
     window.addEventListener("scroll", checkVisibility, { passive: true });
     window.addEventListener("resize", checkVisibility);

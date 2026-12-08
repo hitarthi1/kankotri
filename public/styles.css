@@ -475,8 +475,8 @@ body.is-opened .scroll-cue { opacity: 1; }
   transition: transform .4s var(--ease-out), color .3s;
 }
 .icon-btn--location {
-  width: auto; display: inline-flex; align-items: center; justify-content: center; gap: 0;
-  padding: 0 12px; font-size: .85rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+  width: auto; display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  padding: 0 4px 0 0; font-size: .85rem; font-weight: 600; text-decoration: none; white-space: nowrap;
 }
 .icon-btn--location svg { width: 24px; height: 24px; flex: none; }
 .icon-btn:hover { transform: translateY(-3px); color: var(--maroon); }
