@@ -159,12 +159,11 @@ svg .sl { stroke: var(--leaf); fill: none; }
 .cover-message { font-size: 1rem; color: var(--ink); margin: 0 0 22px; max-width: 26ch; }
 .cover-date { width: 100%; margin: -12px 0 16px; }
 .cover-date .divider { display: block; width: min(190px, 88%); height: 24px; margin: 0 auto; }
-.cover-date p { margin: -2px 0; color: var(--maroon); font-family: "Noto Serif Gujarati", var(--font); font-size: .9rem; font-weight: 600; line-height: 1.3; }
+.cover-date p { margin: -2px 0; color: var(--maroon); font-family: var(--font); font-size: .9rem; font-weight: 600; line-height: 1.3; }
 .cover-inviter {
   width: 100%; padding-top: 8px; margin: 0 0 22px;
-  border-top: 1px solid rgba(201,162,74,.65); color: var(--ink);
+  color: var(--ink);
 }
-html[lang="gu"] .cover-inviter { border-top: 0; }
 .cover-inviter-label {
   margin: 0 0 3px; color: var(--maroon); font-size: .72rem; font-weight: 700;
   letter-spacing: .06em; text-transform: uppercase;
@@ -191,10 +190,13 @@ html[lang="gu"] .cover-inviter { border-top: 0; }
 }
 .cover-guest--gu { font-size: 1.2rem; font-weight: 400; }
 .cover-guest--gu .cover-guest-prefix { font-family: "Shrikhand", var(--f-deva); }
+.cover-guest-name { margin-left: .3em; }
+.cover-guest--gu .cover-guest-name { margin-left: .8em; }
 .cover-guest--gu .cover-guest-name {
-  margin-left: .8em; font-family: "Noto Serif Gujarati", var(--font); font-size: .9em; font-weight: 600;
+  font-family: "Noto Serif Gujarati", var(--font); font-size: .9em; font-weight: 600;
 }
-.cover-guest-blank { display: inline-block; width: min(7em, 32vw); margin-left: .8em; border-bottom: 1px solid currentColor; vertical-align: baseline; }
+.cover-guest-blank { display: inline-block; width: min(7em, 32vw); margin-left: .3em; border-bottom: 1px solid currentColor; vertical-align: baseline; }
+.cover-guest--gu .cover-guest-blank { margin-left: .8em; }
 
 /* ============ MUSIC ============ */
 .music-toggle {

@@ -52,8 +52,10 @@ window.INVITATION = {
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "श्री गणेशाय नमः",
     message: "We warmly invite you to celebrate the wedding of Hitarthi and Rutvik with us.",
+    dateText: "Friday, 12 February 2027",
     buttonText: "Tap to open",
     guestPrefix: "Dear",
+    guestName: "",                 // Optional guest name; set here or add ?name=Name to the link
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
     flowerImage: "",               // optional custom flower sprig art
     ganeshImage: "images/ganeshji-photo.jpg",
