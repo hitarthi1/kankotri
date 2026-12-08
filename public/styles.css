@@ -229,11 +229,23 @@ body.is-opened .hero-bg, body.is-opened .hero-scene { transform: scale(1); }
   text-shadow: 0 2px 22px rgba(255,255,255,.7);
   will-change: transform, opacity;
 }
+.hero-title-group { position: relative; z-index: 2; margin: 14vh 0 0; text-align: center; }
+.hero-title-group .hero-names { margin: 0; }
+.hero-title-group .hero-names, .scroll .module-fancy-title { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
+.hero-subtitle {
+  margin: .65em 0 0; color: var(--maroon); font-family: var(--f-deva);
+  font-size: clamp(1.1rem, 3vw, 1.65rem); font-style: italic; font-weight: 600;
+  text-shadow: 0 2px 16px rgba(255,255,255,.8);
+}
+.hero-subtitle span { display: inline-block; opacity: 0; }
+.hero-title-group .hero-names, .hero-subtitle { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
+.hero-title-group .hero-names, .hero-subtitle { color: var(--maroon); }
 .hero-names span { display: inline-block; opacity: 0; }
 .hero-names .amp { font-size: .42em; margin: 0 .35em; color: var(--maroon); vertical-align: middle; }
 body.is-opened .hero-names span { animation: rise 1.6s var(--ease-out) .9s both; }
 body.is-opened .hero-names .amp { animation-delay: 1.15s; }
 body.is-opened .hero-names span:last-child { animation-delay: 1.4s; }
+body.is-opened .hero-subtitle span { animation: rise 1.6s var(--ease-out) 1.3s both; }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); filter: blur(8px); } to { opacity: 1; transform: none; filter: blur(0); } }
 .scroll-cue {
   position: absolute; z-index: 2; bottom: 22px; left: 50%; width: 22px; height: 36px; margin-left: -11px;
@@ -292,6 +304,10 @@ body.is-opened .scroll-cue { opacity: 1; }
 .scroll .rel { font-weight: 400; font-style: italic; font-size: .85rem; opacity: .85; margin-top: 12px; }
 .scroll .and { opacity: .75; font-size: .8rem; font-weight: 400; }
 .scroll .list p + p { margin-top: 7px; }
+.scroll .module-fancy-note { margin: 0 0 18px; padding: 0 0 14px; border-bottom: 1px solid rgba(201,162,74,.55); }
+.scroll .module-fancy-title { margin: 0; color: var(--gold-light); font-family: var(--f-deva); font-size: clamp(1.6rem, 4vw, 2.1rem); font-weight: 700; }
+.scroll .module-fancy-subtitle { margin: 4px 0 0; color: var(--gold-light); font-size: clamp(1rem, 2.5vw, 1.3rem); font-style: italic; }
+.scroll .module-fancy-title, .scroll .module-fancy-subtitle { color: var(--rose); font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
 .scroll .module-copy p + p { margin-top: 7px; }
 .scroll .module-names { margin-top: 12px; font-size: clamp(.85rem, 2vw, 1.05rem); font-weight: 700; overflow-wrap: anywhere; }
 .scroll .compliment-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; text-align: left; }

@@ -369,9 +369,13 @@
   function renderHero() {
     var h = C.hero;
     if (!on(h)) return "";
+    var title = h.title
+      ? '<div class="hero-title-group"><h1 class="hero-names"><span>' + esc(h.title) + "</span></h1>" +
+        (h.subtitle ? '<p class="hero-subtitle"><span>' + esc(h.subtitle) + "</span></p>" : "") + "</div>"
+      : '<h1 class="hero-names"><span>' + esc(h.brideName) + '</span><span class="amp">' + esc(h.joiner) + "</span><span>" + esc(h.groomName) + "</span></h1>";
     return '<section class="hero">' +
       imgOr(h.backgroundImage, ART.heroScene(), "", "hero-bg") +
-      '<h1 class="hero-names"><span>' + esc(h.brideName) + '</span><span class="amp">' + esc(h.joiner) + "</span><span>" + esc(h.groomName) + "</span></h1>" +
+      title +
       '<span class="scroll-cue" aria-hidden="true"></span>' +
       "</section>";
   }
@@ -476,11 +480,15 @@
     var cm = C.compliments, n = C.notes;
     if (on(cm) && cm.intro) {
       var intro = cm.intro;
+      var fancyNote = intro.fancyTitle
+        ? '<div class="module-fancy-note"><p class="module-fancy-title">' + esc(intro.fancyTitle) + "</p>" +
+          (intro.fancySubtitle ? '<p class="module-fancy-subtitle">' + esc(intro.fancySubtitle) + "</p>" : "") + "</div>"
+        : "";
       var paragraphs = (intro.paragraphs || []).map(function (text) { return "<p>" + esc(text) + "</p>"; }).join("");
       var names = (intro.names || []).length
         ? '<p class="module-names">' + intro.names.map(esc).join(", ") + "</p>"
         : "";
-      out += scroll("<h3>" + esc(intro.heading) + '</h3><div class="module-copy">' + paragraphs + "</div>" + names);
+      out += scroll(fancyNote + "<h3>" + esc(intro.heading) + '</h3><div class="module-copy">' + paragraphs + "</div>" + names);
     }
     if (on(cm)) out += (cm.groups || []).map(function (group) {
       var columns = (group.columns || []).map(function (names) {

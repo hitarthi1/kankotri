@@ -51,7 +51,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
-    message: "આપને હિતાર્થી અને ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
+    message: "આપને ચિ. હિતાર્થી અને ચિ. ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
     buttonText: "ખોલવા માટે ટેપ કરો",
     guestPrefix: "પ્રિય",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -74,6 +74,8 @@ window.INVITATION = {
     brideName: "હિતાર્થી",
     groomName: "ઋત્વિક",
     joiner: "&",
+    title: "શુભ વિવાહ",
+    subtitle: "આનંદના રૂડા અવસર",
     backgroundImage: ""            // e.g. "images/mandap.jpg"
   },
 
@@ -144,7 +146,7 @@ window.INVITATION = {
       { name: "ગણેશ સ્થાપના ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
       { name: "મંડપ મુહુર્ત",             venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
       { name: "જાન આગમન",         venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 10:00 ",  image: "images/baarat.png" },
-      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15 પછી", image: "images/bhojan.svg", stackDateTime: true },
+      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15 થી આપના આગમન સુધી", image: "images/bhojan.svg", stackDateTime: true },
       { name: "હસ્ત મેળાપ",        venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:30",  image: "images/wedding.png" },
       { name: "કન્યા વિદાય",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "બપોરે 2:00",         image: "images/kanya-vidai.svg" }
     ]
@@ -155,6 +157,8 @@ window.INVITATION = {
     show: true,
     intro: {
       heading: "મીઠો ટહુકો",
+      fancyTitle: "શુભ વિવાહ",
+      fancySubtitle: "આનંદના રૂડા અવસર",
       paragraphs: [
         "પત્રિકા લેજો સંભાળી, જો જો  પડી ના જાય, ધીરે ધીરે વાંચો, લીટી રહી ના જાય, સમયની ઘડી છે ન્યારી, કુદરતની કૃપા છે પ્યારી,",
         "અમે રાહ જોઈ રહ્યા છીએ તમારી, તો પછી કરો ને અમારી બહેનના લગ્નમાં આવવાની તૈયારી...."
