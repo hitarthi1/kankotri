@@ -251,10 +251,16 @@
   }
 
   /* ---------- sections ---------- */
+  function formatGuestName(name) {
+    return String(name || "").trim().slice(0, 80).replace(/[A-Za-z]+/g, function (word) {
+      return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+    });
+  }
+
   function getGuestName() {
     var params = new URLSearchParams(location.search);
     var queryName = params.get("name") || params.get("guest") || params.get("to");
-    if (queryName) return queryName.trim().slice(0, 80);
+    if (queryName) return formatGuestName(queryName);
 
     var parts = location.pathname.split("/").filter(Boolean);
     if (!parts.length) return "";
@@ -265,10 +271,10 @@
     if (!parts.length) return "";
     var last = parts[parts.length - 1].replace(/\.(html?|php)$/i, "");
     if (last && !/^(index|index-gu|english|gujarati)$/.test(last)) {
-      try { return decodeURIComponent(last).replace(/[-_]+/g, " ").trim().slice(0, 80); }
+      try { return formatGuestName(decodeURIComponent(last).replace(/[-_]+/g, " ")); }
       catch (_) { return ""; }
     }
-    return "";
+    return formatGuestName(C.cover && C.cover.guestName);
   }
 
   function scrollToElement(element, duration) {
@@ -306,7 +312,14 @@
     backButton.hidden = true;
     document.body.appendChild(backButton);
     var guestName = getGuestName();
-    var guestLine = guestName ? "<span class=\"cover-guest\">" + esc(c.guestPrefix ? c.guestPrefix + " " : "") + esc(guestName) + "</span>" : "";
+    var guestLine = guestName || c.guestPrefix
+      ? '<span class="cover-guest' + (C.lang === "gu" ? " cover-guest--gu" : "") + '">' +
+        (c.guestPrefix ? '<span class="cover-guest-prefix">' + esc(c.guestPrefix) + "</span>" : "") +
+        (guestName
+          ? '<span class="cover-guest-name">' + esc(guestName) + "</span>"
+          : '<span class="cover-guest-blank" aria-hidden="true"></span>') +
+        "</span>"
+      : "";
     var inviterBlock = c.inviter
       ? '<div class="cover-inviter">' +
         '<p class="cover-inviter-label">' + esc(c.inviter.label) + "</p>" +
@@ -332,6 +345,9 @@
     var coverDeities =
       imgOr(c.ganeshImage, "", "Ganeshji", "cover-deity cover-deity--ganesh") +
       imgOr(c.bhavaniImage, "", "Maa Bhavani", "cover-deity cover-deity--bhavani");
+    var coverDate = c.dateText
+      ? '<div class="cover-date">' + ART.divider() + '<p>' + esc(c.dateText) + "</p>" + ART.divider() + "</div>"
+      : "";
     host.innerHTML =
       '<div class="door door--top">' + sprig("sprig--left") + sprig("sprig--right") + "</div>" +
       '<div class="door door--bottom">' + elephant("elephant--left") + elephant("elephant--right") + "</div>" +
@@ -341,6 +357,7 @@
         '<p class="cover-blessing">' + esc(c.blessing) + "</p>" +
         guestLine +
         '<p class="cover-message">' + esc(c.message) + "</p>" +
+        coverDate +
         inviterBlock +
         '<div class="cover-open-prompt"><button class="btn" type="button" id="openBtn">' + esc(c.buttonText) + "</button></div>" +
       "</div>";

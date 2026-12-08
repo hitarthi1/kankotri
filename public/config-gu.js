@@ -52,8 +52,10 @@ window.INVITATION = {
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
     message: "આપને ચિ. હિતાર્થી અને ચિ. ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
+    dateText: "શુક્રવાર, ૧૨ ફેબ્રુઆરી ૨૦૨૭",
     buttonText: "ખોલવા માટે ટેપ કરો",
-    guestPrefix: "પ્રિય",
+    guestPrefix: "સ્નેહીશ્રી",
+    guestName: "",                // Optional guest name; set here or add ?name=Name to the link
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
     flowerImage: "",               // optional custom flower sprig art
     ganeshImage: "images/ganeshji-photo.jpg",
@@ -63,7 +65,7 @@ window.INVITATION = {
       names: ["શ્રી પંકજકુમાર મોહનલાલ પટેલ", "શ્રીમતી તૃપ્તિબેન પંકજકુમાર પટેલ"],
       contacts: [
         { address: "34, રામબાગ સોસાયટી, બાલીસણા,જિલ્લો પાટણ", phone: "9979255885" },
-        { address: "34, મારુતિ આનંદ ટાઉનશિપ, ચિત્રા, ભાવનગર", phone: "7043694646" }
+        { address: "34, મારુતિ નંદન ટાઉનશિપ, ચિત્રા, ભાવનગર", phone: "7043694646" }
       ]
     }
   },
