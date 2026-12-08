@@ -51,7 +51,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
-    message: "આપ સૌને હિતાર્થી અને ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
+    message: "આપને હિતાર્થી અને ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
     buttonText: "ખોલવા માટે ટેપ કરો",
     guestPrefix: "પ્રિય",
     elephantImage: "",             // optional custom elephant art (used everywhere elephants appear)
@@ -124,11 +124,15 @@ window.INVITATION = {
     show: true,
     // type "photo": image + caption   |   type "text": a short note
     frames: [
-      { type: "photo", image: "images/couple-airport-selfie.jpg", caption: "#અમારાપ્રારંભ" },
-      { type: "text", text: "કેટલીક વાર્તાઓ વિશાળ gesturesથી શરૂ થાય છે. અમારી વાર્તા એક સરળ વાતચીતથી શરૂ થઈ." },
-      { type: "photo", image: "images/couple-night-selfie.jpg", caption: "#સાહસો" },
-      { type: "text", text: "મિત્રત્વ પ્રેમમાં રૂપાંતરિત થયું અને જીવનના સૌથી સુંદર क्षણો આપણે સાથે શૅર કરીએ તે સમજાયું." },
-      { type: "photo", image: "images/couple-evening-selfie.jpg", caption: "#નાનીવિશેષબાતો" }
+      { type: "photo", image: "images/couple-airport-selfie.jpg", caption: "#શરૂઆત" },
+      { type: "text", text: "કેટલીક પ્રેમકથાઓ ભવ્ય પ્રસંગોથી શરૂ થાય છે, પરંતુ અમારી પ્રેમગાથાની શરૂઆત એક નાનકડી વાતચીતથી થઈ હતી." },
+      { type: "photo", image: "images/couple-night-selfie.jpg", caption: "#સફર" },
+      { type: "text", text: "મિત્રતા ધીમે ધીમે પ્રેમમાં પરિણમી અને સમજાયું કે જીવનની સૌથી સુંદર ક્ષણો એ જ છે, જે અમે એકબીજા સાથે વિતાવી છે." },
+      { type: "photo", image: "images/couple-evening-selfie.jpg", caption: "#નાનકડીમીઠીયાદો" },
+      { type: "text", text: "સગાઈની આ યાદગાર પળે, અમારા પ્રેમને મળ્યું જીવનભરનું વચન."},
+      { type: "photo", image: "images/couple-engagement.jpg", alt: "સગાઈના પ્રસંગે હિતાર્થી અને ઋત્વિક", caption: "#સગાઈ"},
+      { type: "text", text: "હાથમાં હાથ લઈને, જીવનની દરેક પળ સાથે માણવાની શરૂઆત." },
+      { type: "photo", image: "images/couple-engagement-outdoor.jpg", alt: "બગીચામાં હાથ પકડીને ઉભેલા હિતાર્થી અને ઋત્વિક"},
     ]
   },
 
@@ -140,7 +144,7 @@ window.INVITATION = {
       { name: "ગણેશ સ્થાપના ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
       { name: "મંડપ મુહુર્ત",             venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
       { name: "જાન આગમન",         venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 10:00 ",  image: "images/baarat.png" },
-      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15", image: "images/bhojan.svg" },
+      { name: "ભોજન સમારંભ",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:15 પછી", image: "images/bhojan.svg", stackDateTime: true },
       { name: "હસ્ત મેળાપ",        venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 11:30",  image: "images/wedding.png" },
       { name: "કન્યા વિદાય",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road,Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "બપોરે 2:00",         image: "images/kanya-vidai.svg" }
     ]
@@ -152,7 +156,7 @@ window.INVITATION = {
     intro: {
       heading: "મીઠો ટહુકો",
       paragraphs: [
-        "પત્રિકા લેજો સંભાળી, જો જો પડી ના જાય, ધીરે ધીરે વાંચો, લીટી રહી ના જાય, સમયની ઘડી છે ન્યારી, કુદરતની કૃપા છે પ્યારી,",
+        "પત્રિકા લેજો સંભાળી, જો જો  પડી ના જાય, ધીરે ધીરે વાંચો, લીટી રહી ના જાય, સમયની ઘડી છે ન્યારી, કુદરતની કૃપા છે પ્યારી,",
         "અમે રાહ જોઈ રહ્યા છીએ તમારી, તો પછી કરો ને અમારી બહેનના લગ્નમાં આવવાની તૈયારી...."
       ],
       names: ["હેત", "દેવાંશી", "વૈદેહી", "પરમ", "વ્રજ","હસ્ત", "વૃંદ", "સ્નેહી", "અંશ"]
@@ -183,7 +187,7 @@ window.INVITATION = {
         columns: [
           [
             "સ્વ. પશીબેન દ્વારકાદાસ પટેલ",
-            "અ.સૌ. કાંતાબેન મોહનલાલ પટેલ",
+            "અ.સૌ. કાન્તાબેન મોહનલાલ પટેલ",
             "ગં.સ્વ. મધુબેન ત્રિકમલાલ પટેલ",
             "ગં.સ્વ. સવિતાબેન પ્રવીણભાઈ પટેલ",
             "અ.સૌ. રંજનબેન ભરતભાઈ પટેલ",
@@ -245,7 +249,7 @@ window.INVITATION = {
   /* ---------- 11. Closing ---------- */
   closing: {
     show: true,
-    message: "તમારી હાજરી અમારા માટે સૌથી વધારે મહત્વપૂર્ણ છે",
+    message: "આપની ઉપસ્થિતિ અને આશીર્વાદ જ અમારા માટે અમૂલ્ય ભેટ છે.",
     backgroundImage: ""            // e.g. "images/palace-sunset.jpg"
   },
 
@@ -262,6 +266,7 @@ window.INVITATION = {
     venueAlt: "લગ્ન સ્થળ",
     logoAlt: "લોગો",
     mapForPrefix: "નકશો ખોલો",
-    modalClose: "બંધ કરો"
+    modalClose: "બંધ કરો",
+    backToCover: "Back"
   }
 };

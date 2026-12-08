@@ -198,6 +198,14 @@ svg .sl { stroke: var(--leaf); fill: none; }
 }
 .music-toggle[hidden] { display: none; }
 .music-toggle svg { width: 18px; height: 18px; }
+.back-to-cover {
+  position: fixed; left: 16px; bottom: 16px; z-index: 40;
+  border: 1px solid rgba(201,162,74,.7); border-radius: 999px;
+  padding: .5em 1em; background: rgba(247,242,232,.94); color: var(--maroon);
+  box-shadow: 0 4px 14px -6px rgba(0,0,0,.3); backdrop-filter: blur(6px);
+  font-size: .82rem; font-weight: 600;
+}
+.back-to-cover[hidden] { display: none; }
 
 /* ============ 2. HERO ============ */
 .hero {
@@ -429,6 +437,8 @@ body.is-opened .scroll-cue { opacity: 1; }
   font-size: .8rem;
 }
 .cer-when small { font-size: .72rem; color: var(--maroon); font-weight: 600; white-space: nowrap; }
+.cer-card--stacked .cer-when { flex-direction: column; align-items: center; gap: 3px; text-align: center; }
+.cer-card--stacked .cer-when small { white-space: normal; }
 
 /* ============ 10. LINKS ============ */
 .links { display: flex; justify-content: center; gap: 24px; padding: 0 16px var(--section-y); }

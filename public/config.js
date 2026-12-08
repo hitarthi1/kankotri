@@ -128,7 +128,10 @@ window.INVITATION = {
       { type: "text", text: "Some stories begin with grand gestures. Ours started with a simple conversation." },
       { type: "photo", image: "images/couple-night-selfie.jpg", caption: "#adventures" },
       { type: "text", text: "Friendship grew into something more, and we realized life's best moments were the ones we shared together." },
-      { type: "photo", image: "images/couple-evening-selfie.jpg", caption: "#thelittlethings" }
+      { type: "photo", image: "images/couple-evening-selfie.jpg", caption: "#thelittlethings" },
+      { type: "text", text: "Every moment with you feels like a beautiful beginning." },
+      { type: "photo", image: "images/couple-engagement.jpg", caption: "A moment to treasure", wide: true },
+      { type: "photo", image: "images/couple-engagement-outdoor.jpg", caption: "Hand in hand, always.", wide: true }
     ]
   },
 
@@ -140,7 +143,7 @@ window.INVITATION = {
       { name: "Ganesh Sthapana",  venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "06:30 AM", image: "" },
       { name: "Mandap Muhurat",   venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "07:00 AM", image: "" },
       { name: "Jan Agaman",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "10:00 AM", image: "images/baarat.png" },
-      { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "11:15 AM", image: "images/bhojan.svg" },
+      { name: "Bhojan Samarambh", venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "11:15 AM onwards ", image: "images/bhojan.svg" },
       { name: "Hast Melap",       venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "11:30 AM", image: "images/wedding.png" },
       { name: "Kanya Vidai",      venue: "Kausar - Banquet Hall, Odhav S.P Ring Road, Odhav Cross Road, Ahmedabad", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "Fri, 12 Feb 2027", time: "02:00 PM", image: "images/kanya-vidai.svg" }
     ]
@@ -260,6 +263,7 @@ window.INVITATION = {
     venueAlt: "Wedding venue",
     logoAlt: "Logo",
     mapForPrefix: "Open map for",
-    modalClose: "Close"
+    modalClose: "Close",
+    backToCover: "Back to cover"
   }
 };

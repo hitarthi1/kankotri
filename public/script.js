@@ -296,7 +296,15 @@
   function renderCover() {
     var c = C.cover;
     var host = $("#cover");
+    var ui = C.ui || {};
     if (!on(c)) { host.classList.add("is-gone"); document.body.classList.remove("is-locked"); document.body.classList.add("is-opened"); return; }
+    var backButton = document.createElement("button");
+    backButton.type = "button";
+    backButton.className = "back-to-cover";
+    backButton.textContent = "← " + (ui.backToCover || "Back to cover");
+    backButton.setAttribute("aria-label", ui.backToCover || "Back to cover");
+    backButton.hidden = true;
+    document.body.appendChild(backButton);
     var guestName = getGuestName();
     var guestLine = guestName ? "<span class=\"cover-guest\">" + esc(c.guestPrefix ? c.guestPrefix + " " : "") + esc(guestName) + "</span>" : "";
     var inviterBlock = c.inviter
@@ -345,7 +353,15 @@
         var firstSection = $(".scroll-section", $("#app"));
         scrollToElement(firstSection, 2600);
       }, reduceMotion ? 0 : 2100);
-      setTimeout(function () { host.classList.add("is-gone"); }, reduceMotion ? 0 : 2100);
+      setTimeout(function () { host.classList.add("is-gone"); backButton.hidden = false; }, reduceMotion ? 0 : 2100);
+    });
+    backButton.addEventListener("click", function () {
+      host.classList.remove("is-gone", "is-open");
+      document.body.classList.remove("is-opened");
+      document.body.classList.add("is-locked");
+      backButton.hidden = true;
+      window.scrollTo(0, 0);
+      $("#openBtn").focus({ preventScroll: true });
     });
     $("#openBtn").focus({ preventScroll: true });
   }
@@ -406,11 +422,11 @@
     var s = C.story;
     if (!on(s)) return "";
     var frames = (s.frames || []).map(function (fr, i) {
-      var wide = fr.type === "photo" && i % 2 === 0 && i > 0;
+      var wide = fr.wide || (fr.type === "photo" && i % 2 === 0 && i > 0);
       var body = fr.type === "text"
         ? '<p class="frame-text">' + esc(fr.text) + "</p>"
-        : '<div class="frame-photo">' + imgOr(fr.image, ART.photoPlaceholder(fr.caption), fr.caption) + "</div>" +
-          '<p class="frame-caption">' + esc(fr.caption) + "</p>";
+        : '<div class="frame-photo">' + imgOr(fr.image, ART.photoPlaceholder(fr.alt || fr.caption), fr.alt || fr.caption) + "</div>" +
+          (fr.caption ? '<p class="frame-caption">' + esc(fr.caption) + "</p>" : "");
       return '<div class="frame"><span class="frame-nail"></span><div class="frame-box' + (wide ? " frame-box--wide" : "") + '">' + body + "</div></div>";
     }).join("");
     return '<section class="story paper" id="story"><div class="story-sticky"><div class="story-rail"></div>' +
@@ -429,7 +445,7 @@
       var when = e.date || e.time
         ? '<div class="cer-when">' + (e.date ? "<span>" + esc(e.date) + "</span>" : "") + (e.time ? "<small>" + esc(e.time) + "</small>" : "") + "</div>"
         : "";
-      var card = '<article class="cer-card reveal" style="--i:' + (i % 3) + '">' + outline + '<div class="cer-card-inner">' +
+      var card = '<article class="cer-card reveal' + (e.stackDateTime ? " cer-card--stacked" : "") + '" style="--i:' + (i % 3) + '">' + outline + '<div class="cer-card-inner">' +
         '<div class="cer-art">' + imgOr(e.image, ART.mandap(), e.name) + "</div>" +
         "<h3>" + esc(e.name) + "</h3>" +
         '<div class="cer-venue"><span>' + esc(e.venue) + "</span>" +
