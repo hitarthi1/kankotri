@@ -1,4 +1,4 @@
-/*
+﻿/*
  * ============================================================
  *  WEDDING INVITATION — EDIT EVERYTHING HERE
  * ============================================================
@@ -51,6 +51,7 @@ window.INVITATION = {
     logoImage: "",                 // e.g. "images/ganesha.png" (leave "" for built-in symbol)
     logoSymbol: "ॐ",               // used when logoImage is empty
     blessing: "શ્રી ગણેશાય નમઃ",
+    title: "શુભ વિવાહ",
     message: "આપને ચિ. હિતાર્થી અને ચિ. ઋત્વિકના લગ્નના શુભ ઉત્સવમાં પધારવા હૃદયપૂર્વક આમંત્રણ છે",
     dateText: "શુક્રવાર, ૧૨ ફેબ્રુઆરી ૨૦૨૭",
     buttonText: "ખોલવા માટે ટેપ કરો",
@@ -76,8 +77,9 @@ window.INVITATION = {
     brideName: "હિતાર્થી",
     groomName: "ઋત્વિક",
     joiner: "&",
-    title: "શુભ વિવાહ",
-    subtitle: "આનંદના રૂડા અવસર",
+    preTitle: "॥ શ્રી ગણેશાય નમઃ ॥\n॥ શ્રી ભવાની માતાય નમઃ ॥",
+    // title: "શુભ વિવાહ",
+    subtitle: "આનંદના રૂડા અવસર\n॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ:। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
     backgroundImage: ""            // e.g. "images/mandap.jpg"
   },
 
@@ -142,8 +144,8 @@ window.INVITATION = {
 
   /* ---------- 7. Ceremonies ---------- */
   ceremonies: {
-    show: true, 
-    heading: "સમારંભો", 
+    show: true,
+    heading: "સમારંભો",
     events: [
       { name: "ગણેશ સ્થાપના ",      venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 06:30", image: "" },
       { name: "મંડપ મુહુર્ત",             venue: "કૌસર - બેન્ક્વેટ હોલ, ઓઢવ એસ.પી. રિંગ રોડ, ઓઢવ ક્રોસ રોડ, અમદાવાદ", mapLink: "https://maps.app.goo.gl/kNjzYmsfd9wKttek7", date: "શુક્ર, 12 ફેબ્રુઆરી 2027", time: "સવારે 07:00", image: "" },
@@ -177,7 +179,7 @@ window.INVITATION = {
             "સ્વ. ત્રિકમલાલ પુંજીરામ પટેલ",
             "સ્વ. પ્રવીણભાઈ દ્વારકાદાસ પટેલ",
             "શ્રી ભરતભાઈ દ્વારકાદાસ પટેલ",
-            
+
           ],
           [
             "શ્રી વિકાસભાઈ દ્વારકાદાસ પટેલ",
@@ -212,7 +214,7 @@ window.INVITATION = {
           [
             "સોનલબેન અમિતકુમાર પટેલ",
             "ઉર્મિલાબેન કનૈયાલાલ પટેલ",
-            
+
           ],
           [
             "રૂપલબેન ચંદ્રેશકુમાર પટેલ",

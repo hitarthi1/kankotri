@@ -355,6 +355,7 @@
         coverDeities +
         '<div class="cover-logo">' + imgOr(c.logoImage, "<span>" + esc(c.logoSymbol) + "</span>", "Logo") + "</div>" +
         '<p class="cover-blessing">' + esc(c.blessing) + "</p>" +
+        (c.title ? '<p class="cover-wedding-title">' + esc(c.title) + "</p>" : "") +
         guestLine +
         '<p class="cover-message">' + esc(c.message) + "</p>" +
         coverDate +
@@ -386,9 +387,20 @@
   function renderHero() {
     var h = C.hero;
     if (!on(h)) return "";
-    var title = h.title
-      ? '<div class="hero-title-group"><h1 class="hero-names"><span>' + esc(h.title) + "</span></h1>" +
-        (h.subtitle ? '<p class="hero-subtitle"><span>' + esc(h.subtitle) + "</span></p>" : "") + "</div>"
+    var subtitle = h.subtitle
+      ? h.subtitle.split(/\r?\n/).map(function (line, index) {
+          return '<span class="' + (index === 0 ? "hero-subtitle-main" : "hero-subtitle-sloka") + '">' + esc(line) + "</span>";
+        }).join("")
+      : "";
+    var preTitle = h.preTitle
+      ? h.preTitle.split(/\r?\n/).map(function (line) {
+          return '<span class="hero-pretitle-sloka">' + esc(line) + "</span>";
+        }).join("")
+      : "";
+    var title = (h.title || preTitle)
+      ? '<div class="hero-title-group">' + (preTitle ? '<p class="hero-pretitle">' + preTitle + "</p>" : "") +
+        (h.title ? '<h1 class="hero-names"><span>' + esc(h.title) + "</span></h1>" : "") +
+        (subtitle ? '<p class="hero-subtitle">' + subtitle + "</p>" : "") + "</div>"
       : '<h1 class="hero-names"><span>' + esc(h.brideName) + '</span><span class="amp">' + esc(h.joiner) + "</span><span>" + esc(h.groomName) + "</span></h1>";
     return '<section class="hero">' +
       imgOr(h.backgroundImage, ART.heroScene(), "", "hero-bg") +

@@ -156,12 +156,22 @@ svg .sl { stroke: var(--leaf); fill: none; }
 .cover-deity--ganesh { left: clamp(12px, 4vw, 20px); object-fit: cover; object-position: center 24%; }
 .cover-deity--bhavani { right: clamp(12px, 4vw, 20px); object-fit: cover; object-position: center 24%; }
 .cover-blessing { font-family: var(--f-deva); color: var(--maroon); font-size: 1.15rem; margin: 0 0 16px; }
+.cover-wedding-title {
+  margin: -7px 0 14px;
+  color: var(--maroon);
+  font-family: "Shrikhand", "Noto Serif Gujarati", serif;
+  font-size: clamp(1rem, 3vw, 1rem);
+  font-style: normal;
+  font-weight: 300;
+  line-height: 1.1;
+  text-align: center;
+}
 .cover-message { font-size: 1rem; color: var(--ink); margin: 0 0 22px; max-width: 26ch; }
-.cover-date { width: 100%; margin: -12px 0 16px; }
+.cover-date { width: 100%; margin: -12px 0 8px; }
 .cover-date .divider { display: block; width: min(190px, 88%); height: 24px; margin: 0 auto; }
 .cover-date p { margin: -2px 0; color: var(--maroon); font-family: var(--font); font-size: .9rem; font-weight: 600; line-height: 1.3; }
 .cover-inviter {
-  width: 100%; padding-top: 8px; margin: 0 0 22px;
+  width: 100%; padding-top: 4px; margin: 0 0 14px;
   color: var(--ink);
 }
 .cover-inviter-label {
@@ -181,7 +191,7 @@ svg .sl { stroke: var(--leaf); fill: none; }
 .cover-phone-numbers span { color: var(--gold); }
 .cover-guest {
   display: block;
-  margin: -4px 0 10px;
+  margin: -2px 0 6px;
   color: var(--maroon);
   font-size: 1.08rem;
   font-weight: 700;
@@ -243,14 +253,41 @@ body.is-opened .hero-bg, body.is-opened .hero-scene { transform: scale(1); }
 }
 .hero-title-group { position: relative; z-index: 2; margin: 14vh 0 0; text-align: center; }
 .hero-title-group .hero-names { margin: 0; }
-.hero-title-group .hero-names, .scroll .module-fancy-title { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
-.hero-subtitle {
-  margin: .65em 0 0; color: var(--maroon); font-family: var(--f-deva);
-  font-size: clamp(1.1rem, 3vw, 1.65rem); font-style: italic; font-weight: 600;
+.hero-pretitle {
+  margin: 0 0 .25em;
+  color: var(--maroon);
   text-shadow: 0 2px 16px rgba(255,255,255,.8);
 }
-.hero-subtitle span { display: inline-block; opacity: 0; }
-.hero-title-group .hero-names, .hero-subtitle { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
+.hero-pretitle-sloka {
+  display: block;
+  font-family: "Tiro Devanagari Sanskrit", "Noto Serif Gujarati", serif;
+  font-size: clamp(.68rem, 1.8vw, .9rem);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.28;
+}
+.hero-title-group .hero-names, .scroll .module-fancy-title { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
+.hero-subtitle {
+  margin: .45em 0 0; color: var(--maroon);
+  text-shadow: 0 2px 16px rgba(255,255,255,.8);
+}
+.hero-subtitle span { display: block; opacity: 0; }
+.hero-subtitle-main {
+  font-family: "Shrikhand", "Noto Serif Gujarati", serif;
+  font-size: clamp(1.55rem, 4vw, 2.15rem);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.hero-subtitle-sloka {
+  font-family: "Tiro Devanagari Sanskrit", "Noto Serif Gujarati", serif;
+  font-size: clamp(.68rem, 1.8vw, .9rem);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.28;
+  margin-top: .12em;
+}
+.hero-title-group .hero-names { font-family: "Shrikhand", var(--f-deva); font-style: normal; font-weight: 400; }
 .hero-title-group .hero-names, .hero-subtitle { color: var(--maroon); }
 .hero-names span { display: inline-block; opacity: 0; }
 .hero-names .amp { font-size: .42em; margin: 0 .35em; color: var(--maroon); vertical-align: middle; }
@@ -548,10 +585,10 @@ body.is-opened .scroll-cue { opacity: 1; }
   .cover-logo span { font-size: 42px; }
   .cover-blessing { font-size: 1rem; margin-bottom: 10px; }
   .cover-message { font-size: .92rem; line-height: 1.3; margin-bottom: 8px; }
-  .cover-date { margin: -4px 0 8px; }
+  .cover-date { margin: -4px 0 5px; }
   .cover-date .divider { height: 16px; }
   .cover-date p { font-size: .8rem; }
-  .cover-inviter { padding-top: 6px; margin-bottom: 22px; }
+  .cover-inviter { padding-top: 3px; margin-bottom: 12px; }
   .cover-inviter-label { font-size: .66rem; line-height: 1.15; margin-bottom: 2px; }
   .cover-inviter-names { font-size: .72rem; margin-bottom: 4px; }
   .cover-contact { font-size: .66rem; line-height: 1.2; }
