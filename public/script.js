@@ -413,6 +413,7 @@
     var f = C.families;
     if (!on(f)) return "";
     return '<section class="scroll-section paper">' +
+      (f.heading ? '<p class="family-heading">' + esc(f.heading) + "</p>" : "") +
       (f.intro ? '<p class="family-intro">' + esc(f.intro) + "</p>" : "") +
       (f.people || []).map(function (p) {
       return scroll(
